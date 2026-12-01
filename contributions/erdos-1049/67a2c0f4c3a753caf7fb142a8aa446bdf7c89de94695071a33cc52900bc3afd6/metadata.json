@@ -1,0 +1,37 @@
+{
+  "contribution_id": "67a2c0f4c3a753caf7fb142a8aa446bdf7c89de94695071a33cc52900bc3afd6",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "license.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size": 11358
+      },
+      {
+        "name": "script.lean",
+        "sha256": "092fac44e448e69c14a612db4b2c867b122ba1d708fa3edc53caade0029cd4bd",
+        "size": 14451
+      },
+      {
+        "name": "sources.md",
+        "sha256": "426a58835a22aae0ce92066e66c9b400f10a22b29ba36c01991d8683bf238663",
+        "size": 2737
+      }
+    ],
+    "author": "d167f8dbd8e4579f77b15ace06920eed87060b2f18e0841ac6b80f3c350312c4",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5DyibFAjx9h7JjvrUn9FPDe3DAa7msyhBEX18V6utPE6nQ7n",
+      "hotkey": "5HK8D6mN5RuJx2qLgWufcJrJL2yX151uiQRVjPqUZdig4992"
+    },
+    "reward_target_id": "fc-target:Erdos1049.erdos_1049",
+    "schema_version": 1,
+    "target": "erdos-1049",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Exact reduced denominator of the Van Assche Pad\u00e9 coefficient at rational bases"
+  },
+  "reward_signature": "845096be74b11b7277036a88db79e3c916f226537f2bbc4d5bdd018646a32d3d1a9ea877b18f45dea359f13a32ce6a24a9f34b08297a04374bd4ed0b80e9e28d",
+  "signature": "8f28c006c1b5dfb4a22c20fea034f0d096dbebbea492896a7a59f43925036c63af3b57c4dbfda00c8da8637f963fc1eac2697d9be4dc3df6455436f185295b06"
+}
