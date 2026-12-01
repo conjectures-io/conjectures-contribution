@@ -175,7 +175,10 @@ theorem arbitrarily_many_rows_three_differences (k : ℕ) :
     exact ⟨lifted _ 3 hb, lifted _ 8 hc⟩
   have distinct (i j : Fin (k+1)) (hlt : i < j) : X i ≠ X j := by
     intro h
-    have hs := Int.natAbs_eq_iff_sq_eq.mp h
+    have hs : (scale i * (R i).A)^2 = (scale j * (R j).A)^2 := by
+      rcases Int.natAbs_eq_natAbs_iff.mp h with he | he
+      · rw [he]
+      · rw [he, neg_sq]
     apply distinct_ratios hlt (R i) (R j)
     apply mul_right_cancel₀ (pow_ne_zero 2 hL)
     calc
