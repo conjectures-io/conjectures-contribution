@@ -1,0 +1,32 @@
+{
+  "contribution_id": "dbef9274c622513ef85f99d76d01314dd1f91e250d29a0ba3557f5a0dd4cbc6f",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "bf36d76e0e69517cfb30acd9f770a493abd8a2ef9a88c889d9c0345a3b8e9fab",
+        "size": 10683
+      },
+      {
+        "name": "sources.md",
+        "sha256": "eec33e14877b1fb9df55a0fb055fdf6eeee441a1632296aa3498b6e862a6128b",
+        "size": 1857
+      }
+    ],
+    "author": "d167f8dbd8e4579f77b15ace06920eed87060b2f18e0841ac6b80f3c350312c4",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5DyibFAjx9h7JjvrUn9FPDe3DAa7msyhBEX18V6utPE6nQ7n",
+      "hotkey": "5HK8D6mN5RuJx2qLgWufcJrJL2yX151uiQRVjPqUZdig4992"
+    },
+    "reward_target_id": "fc-target:Erdos885.erdos_885",
+    "schema_version": 1,
+    "target": "erdos-885",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Three strictly increasing positive factor differences shared by arbitrarily many rows"
+  },
+  "reward_signature": "96bb38a7582b0dc2fdcf13b8cf69b33f3fef14818926b97b5314ef92abff2640c11a9e517da3a5c16ca92842129d340b202a1592e8016191e0f1cf8e1bd7888d",
+  "signature": "c56339abf0084f3759a5f8453e54e1d2b9d8ec9fe56e013145e1179ab3ed9b4a99fd1f6517f8c28b252b871aeca60f5db326c9dfc6d2125e281a0887f0618104"
+}
