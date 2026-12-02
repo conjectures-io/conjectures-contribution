@@ -1,0 +1,32 @@
+{
+  "contribution_id": "045c1addf232546da1f40039e31858250d3580b5f9dc560bf5b266f3419469ce",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "erdos1056_witnesses_k9_to_12.lean",
+        "sha256": "1a4b10603f77582814b38ec0139eb959df29cc39f0232a04ef14ca51f8772985",
+        "size": 9361
+      },
+      {
+        "name": "sources.md",
+        "sha256": "e181b79a5da6945027e276876ef4c6d4ade76e4f81cb2255c3311ea9de607d23",
+        "size": 655
+      }
+    ],
+    "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [],
+    "reward": {
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV"
+    },
+    "reward_target_id": "fc-target:Erdos1056.erdos_1056",
+    "schema_version": 1,
+    "target": "erdos-1056",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Untitled contribution"
+  },
+  "reward_signature": "08d7bfce4ce26f9f470e560bad7d8450ce36aecdb7a6745c8879a08a7037c10d06d04d0a7ca217e6a21e9a675823a28b8bed7ab4242081a11ee2bda1a3700d88",
+  "signature": "fd3cf981b3e8de8564edfcdbf895ff42c59267e4d5d12fb930a3ba3674dd5597875e162befa7739d7367f42cb708571d8ea5b25682e2478be2c1953c2710fe0e"
+}
