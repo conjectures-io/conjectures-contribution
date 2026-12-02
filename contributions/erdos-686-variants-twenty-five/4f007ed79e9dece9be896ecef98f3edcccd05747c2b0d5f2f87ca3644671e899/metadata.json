@@ -1,0 +1,52 @@
+{
+  "contribution_id": "4f007ed79e9dece9be896ecef98f3edcccd05747c2b0d5f2f87ca3644671e899",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "general_bounds.lean",
+        "sha256": "ff5b2ca4e04cc9e7e06952be0492f4bfdabe515f543a5d8855bbf2addc66b3cb",
+        "size": 18513
+      },
+      {
+        "name": "general_even_k.lean",
+        "sha256": "fd870c3b930df19edebfcf44ca8d54775243cf8c0d8f1358e3b6b41c38afff1b",
+        "size": 17463
+      },
+      {
+        "name": "k18.lean",
+        "sha256": "00ac1e47fb772e6f1c1ea0595d2168d60dd6cc4672c2157a822f3ea3708ee058",
+        "size": 76400
+      },
+      {
+        "name": "k20.lean",
+        "sha256": "41d3267d1c964d10b687d8d01de54672cd0d9b8233c11d49d99993831e76b96f",
+        "size": 26998
+      },
+      {
+        "name": "prime_removal.lean",
+        "sha256": "49378c828506cd66bd6ff378395b8a43e86ed01ae5bc73d90f9f6fdf6794f7e4",
+        "size": 35599
+      },
+      {
+        "name": "sources.md",
+        "sha256": "1a3c2d5ec6cddb2fabe1ec863b7105a307bdc392c16a569838921bab6d82e386",
+        "size": 6444
+      }
+    ],
+    "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+    "kind": "partial-proof",
+    "mode": "counterexample",
+    "parents": [],
+    "reward": {
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV"
+    },
+    "reward_target_id": "fc-target:Erdos686.erdos_686.variants.twenty_five",
+    "schema_version": 1,
+    "target": "erdos-686-variants-twenty-five",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Untitled contribution"
+  },
+  "reward_signature": "c8d9e2282cea9e7a84cadd21ba9f17ee966a1ce4f94ad3a88bbd6831f2cd7445e1b9f1bee9d1d30fa85e64b35cb38fcdbae02d236fe8316b24ee2a155c657888",
+  "signature": "9a1f7dd09e903976b624f027b6ea7ddbba6cbc2f897c0d07124b7ed0a5ba7d2cf69877bf23409cd39207305226ecbdf665cf42e9e7365d18c9547d37eff3c505"
+}
