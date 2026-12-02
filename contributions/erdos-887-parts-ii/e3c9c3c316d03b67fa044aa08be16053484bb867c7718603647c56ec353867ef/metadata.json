@@ -1,0 +1,32 @@
+{
+  "contribution_id": "e3c9c3c316d03b67fa044aa08be16053484bb867c7718603647c56ec353867ef",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "rosenfeld_infinite.lean",
+        "sha256": "d33e50bf35de030be405cc66fc2da67d627ee2aa60fa6bf9e0369ec6db985637",
+        "size": 8934
+      },
+      {
+        "name": "sources.md",
+        "sha256": "f3514b37ebe58b008c02bdd54d28ba617e91c06a003bb47a33a6fd953c5af4d0",
+        "size": 2093
+      }
+    ],
+    "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [],
+    "reward": {
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV"
+    },
+    "reward_target_id": "fc-target:Erdos887.erdos_887.parts.ii",
+    "schema_version": 1,
+    "target": "erdos-887-parts-ii",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Untitled contribution"
+  },
+  "reward_signature": "ec0755eb39280efc85fdcbf92ac4e012477ed2a8b1c525abb2e1f94a13f2fe2b5acb9fd86de466d1fcdce841eb50ebd4f104bb6c836d7961f6c365c07f5d1684",
+  "signature": "b5cb9f0a222d38d9e88ad59abcefadd90367eef829bd36966c4fdb801cc90005985d8ab6c37c9aa3f879fa4556397bc4c5667c69dfdbf8a021da0e199e949c06"
+}
