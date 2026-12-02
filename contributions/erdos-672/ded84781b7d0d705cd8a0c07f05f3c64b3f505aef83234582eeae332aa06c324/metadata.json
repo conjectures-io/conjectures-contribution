@@ -1,0 +1,47 @@
+{
+  "contribution_id": "ded84781b7d0d705cd8a0c07f05f3c64b3f505aef83234582eeae332aa06c324",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "ap_reduction.lean",
+        "sha256": "2ea8d551bacc7035f1a370e7699ac66ece328928b73442ae6d7fc6a86431e80e",
+        "size": 12270
+      },
+      {
+        "name": "euler_k4_l2.lean",
+        "sha256": "f177c5d374ee5b4e1425ce0b6416e7c9c303f8caad06d3c32a5a17f049d26ff2",
+        "size": 47732
+      },
+      {
+        "name": "oblath_k3_l4.lean",
+        "sha256": "377e9ce36090490e3ad79d34f2ea04be3fc469a88b684c8bc5a76c130f83c438",
+        "size": 44521
+      },
+      {
+        "name": "oblath_k5_l2.lean",
+        "sha256": "9835a277c7625c73e1ef3c2e52b0548c1782a45b5f64dbf04263125cf50575f5",
+        "size": 68955
+      },
+      {
+        "name": "sources.md",
+        "sha256": "7b049a49d62980d8272d8dd9e6f0954d83042b6ba5f0c616fd4b89aaecee9604",
+        "size": 5247
+      }
+    ],
+    "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [],
+    "reward": {
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV"
+    },
+    "reward_target_id": "fc-target:Erdos672.erdos_672",
+    "schema_version": 1,
+    "target": "erdos-672",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Untitled contribution"
+  },
+  "reward_signature": "00826f6c4a8831a61a9b80f6aa48102ebb637a775eef9c20c025baee7e717e26e970f4d143ebe802c2ac362e8c9b6caa2a353bf9e18ab6a92a9f2d4a3879078e",
+  "signature": "b4f87c815825ea3c36cd95387cc1176a616e0b2740a060b53fe7bc30178db3f326de1a09dfb31e58bb1973efd7415dcc45e2462d0bd560ca686fc3c546d24d07"
+}
