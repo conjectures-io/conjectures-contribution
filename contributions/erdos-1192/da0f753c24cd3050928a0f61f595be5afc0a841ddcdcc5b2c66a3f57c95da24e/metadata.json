@@ -1,0 +1,32 @@
+{
+  "contribution_id": "da0f753c24cd3050928a0f61f595be5afc0a841ddcdcc5b2c66a3f57c95da24e",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "68177d64ddca81daf8a5b03f799f94f134587fa1637bc2db93bd7b291fed1201",
+        "size": 67686
+      },
+      {
+        "name": "sources.md",
+        "sha256": "5183be568f976ccfada935f7eb0f58e2caa0ad8166e47e79e84023ca98b7c8ab",
+        "size": 38562
+      }
+    ],
+    "author": "7ec9ad020f51beb7fe02be4ff62e2bf33ce53b7f1a2ad00e5fe2ff7f27b65b77",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5FRhqAyr11YQsChsxKKQcjkYnk5eeN9F64AEDZwm3GJpGFyT",
+      "hotkey": "5GVjqK3jQThn9S6uVWCVryujVtbNFMvGhCwpCCkvn2PT9Zfk"
+    },
+    "reward_target_id": "fc-target:Erdos1192.erdos_1192",
+    "schema_version": 1,
+    "target": "erdos-1192",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Weak quadratic tails and bounded subquadratic moments for additive bases of every order"
+  },
+  "reward_signature": "801678d2f1818f4330b632e8f740d99e35539c61f77c7d3c3908b0d3e2caac5b585606cd363830bbebbfa974a475cb148e6f71fbd242655f9b46b2ef74532581",
+  "signature": "6619e72f098d78245948867a8fdaee05b49fb364b2f57a2c0d3983344e747b0ad48be639e6e42815eea8592bc33cb671142eeeb5eed08cb9e620b2d48f503701"
+}
