@@ -1,0 +1,32 @@
+{
+  "contribution_id": "15bdabd005eb19067ec010a83f53e8bb4be166b15cd9fa5020d63d31796dde96",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "0e0965fb7ae23e19a067fafa9394b43371711b92c0c5b55de8442ab0b5283d41",
+        "size": 13049
+      },
+      {
+        "name": "sources.md",
+        "sha256": "4c586898d0800d0e9dae79889f55703f603be3fc6e438022910ad77da37256ec",
+        "size": 2109
+      }
+    ],
+    "author": "7ec9ad020f51beb7fe02be4ff62e2bf33ce53b7f1a2ad00e5fe2ff7f27b65b77",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5FRhqAyr11YQsChsxKKQcjkYnk5eeN9F64AEDZwm3GJpGFyT",
+      "hotkey": "5GVjqK3jQThn9S6uVWCVryujVtbNFMvGhCwpCCkvn2PT9Zfk"
+    },
+    "reward_target_id": "fc-target:Erdos366.erdos_366",
+    "schema_version": 1,
+    "target": "erdos-366",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Reduce two explicit Erd\u0151s 366 candidates to squarefullness and exclude a third by exact valuation"
+  },
+  "reward_signature": "3828a2fa081e3b6f7e2285ff251389135029dd811ef2c36a2463a08516d5b92bfc1a0989442ac017c11a52526d0c8cd78c2015fed82516e2355157a7237f9a87",
+  "signature": "8e872f238164e8d63fb4ebe07f37c38198338e319794edebd491973c1d26590127614722dcf8e82402349634fd6a981307a75856a51424efb2903131e0cf4001"
+}
