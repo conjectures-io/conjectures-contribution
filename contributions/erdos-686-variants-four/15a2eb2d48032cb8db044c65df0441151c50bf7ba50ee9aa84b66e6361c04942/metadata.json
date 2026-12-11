@@ -1,0 +1,34 @@
+{
+  "contribution_id": "15a2eb2d48032cb8db044c65df0441151c50bf7ba50ee9aa84b66e6361c04942",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "dae26878da405f2c3549a2d9a4e53c4196943833e8232cb932fd707b0bd17f13",
+        "size": 4428
+      },
+      {
+        "name": "sources.md",
+        "sha256": "ce46b55809bbc71e4899ceb97ff3fce2379db034359385207ca749bfa1669a4d",
+        "size": 4063
+      }
+    ],
+    "author": "7ec9ad020f51beb7fe02be4ff62e2bf33ce53b7f1a2ad00e5fe2ff7f27b65b77",
+    "kind": "partial-proof",
+    "mode": "counterexample",
+    "parents": [
+      "1781fb0179596ab1bc3ac691fd30d55ce83f5ea6123ccfe7dc4659d3790ee100"
+    ],
+    "reward": {
+      "coldkey": "5FRhqAyr11YQsChsxKKQcjkYnk5eeN9F64AEDZwm3GJpGFyT",
+      "hotkey": "5GVjqK3jQThn9S6uVWCVryujVtbNFMvGhCwpCCkvn2PT9Zfk"
+    },
+    "reward_target_id": "fc-target:Erdos686.erdos_686.variants.four",
+    "schema_version": 1,
+    "target": "erdos-686-variants-four",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Exclude multiplier 4 for length sixteen, for all offsets"
+  },
+  "reward_signature": "e64925a3d017edacf1a86dc5a0a85f13132653b15cf9a67290754cbb0bab471bcc459bb22048c1291cef31342299ccbfae75c8899baa5a895d3779a8ba9a4b8c",
+  "signature": "41887712ad8372492c47f6b9f2b4e11090a963c36c4cfdc2bf6dc7c9ff8a9f31ad59c691f3ae8494e665ce255097a7253f8b5e7d15d9d31c23aeef07326c6b07"
+}
