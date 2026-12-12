@@ -1,0 +1,42 @@
+{
+  "contribution_id": "1f3ca2d265000d398d199cdc2b6e588daae43bfc7564f32bab514c3e2026a787",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "apache-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size": 11358
+      },
+      {
+        "name": "componentshortening.lean",
+        "sha256": "06bc1b1d660dd4e570bfd766d2dd355785700a818cb9202250033d0d4c32586d",
+        "size": 100461
+      },
+      {
+        "name": "factory-stewart-notice.txt",
+        "sha256": "f39983aaa360f7f015996309ae95076b320451f71718d4c9ca17969b621452bd",
+        "size": 5385
+      },
+      {
+        "name": "sources.md",
+        "sha256": "b57ad606a0768c5f983bf985af56cfa118d7f2214ad4ef775601254e6124244e",
+        "size": 2987
+      }
+    ],
+    "author": "895afd8c06b90a86a53ed7b89a89ad0676f665b8a357e84edda614e1acab4dee",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5ER6FVojTTLknW3Q9g3ws7L6zV7CSkGrzHQpG2Lptny2kz2z",
+      "hotkey": "5GE1jG6ez8MNm3jyUfwWtBbqJbqAqADbKTLJBMBoZFBNfTye"
+    },
+    "reward_target_id": "fc-target:Erdos99.erdos_99",
+    "schema_version": 1,
+    "target": "erdos-99",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Simultaneous unit-component translations force a balanced diameter inside one component"
+  },
+  "reward_signature": "2ec82afe492050391e8ba3cc37a1b0d1e609362ede7db653cff3c0e5d117c9533ba4828dda8a8c8b12fa15798333e92530f398f17752c970ebc042d0b9b70586",
+  "signature": "fa2d4d42633413d634d8d3e12ab5af74a2804cfcbab243d11b96a25bf7be1f122660b64cdaed985a1499abdf3bd167633925eb6597673c48bdec2e3597ef6303"
+}
