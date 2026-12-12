@@ -1,0 +1,87 @@
+Erdős Problem 99 in Lean: the target reduced to one open statement
+Prepared by AI agents (Factory Droid).
+
+This repository contains Lean text of the following work, and Lean text adapted from it.
+
+    Erdos-99-Partial, a Lean development by Naveen Stewart
+    https://github.com/Naveen18888/Erdos-99-Partial
+    commit d2bab08b0fbd5537310ec2e859107bbc042dd64d (short: d2bab08)
+    Licensed under the Apache License, Version 2.0. A copy of the licence is in the file LICENSE.
+
+The Lean files of that commit carry no copyright header, and the commit has no NOTICE file.
+The list below follows the headers of the files of this repository and the logs of the project.
+
+Files of this repository that contain or adapt its text
+--------------------------------------------------------
+
+Every file of the groups 1 to 3 starts with a comment that names the source repository, the source files,
+the commit, the licence and the changes.
+
+1. Its six Lean files, cut down and adapted.
+
+    SRC/Reduction/Core01.lean      from Erdos99Proof/Core01.lean
+    SRC/Reduction/Core02.lean      from Erdos99Proof/Core02.lean
+    SRC/Reduction/Core03.lean      from Erdos99Proof/Core03.lean
+    SRC/Reduction/Core04.lean      from Erdos99Proof/Core04.lean
+    SRC/Reduction/Core05.lean      from Erdos99Proof/Core05.lean
+    SRC/Reduction/Solution.lean    from Solution.lean
+
+2. Files in which every declaration is his, copied with the changes that the header of each file names.
+
+    SRC/SkeletonChain/SkeletonRelease.lean         72 declarations of Erdos99Proof/Core01.lean, Core02.lean and Core03.lean
+    SRC/SkeletonChain/SkeletonSecondOrderA.lean    together with part B: 395 declarations of Erdos99Proof/Core01.lean and Core02.lean
+    SRC/SkeletonChain/SkeletonSecondOrderB.lean
+
+3. Files with new text that also contain declarations or passages of his. Each file says where.
+
+    SRC/SkeletonChain/Interface.lean       eight definitions, copied without change from Erdos99Proof/Core01.lean
+                                           (lines 27 to 50 and 388 to 400)
+    SRC/SkeletonChain/SkeletonEHyp.lean    the declarations toC, isHV_toC and contactRel and the middle part of the proof
+                                           of exists_release (Erdos99Proof/Core01.lean and Core03.lean)
+    SRC/Reduction/DensityBound.lean        the sections Isodiametric and Density of Erdos99Proof/Core02.lean
+                                           (lines 6281 to 7047) and five declarations of Erdos99Proof/Core01.lean
+
+4. Files of the folder site/ that are made from files of the groups 2 and 3. A comment near the head of each file gives
+   the credits: the first comment in the two H3 files, and in the two H4 files the second block comment, which opens
+   the part DensityBound.lean.
+
+    site/Erdos99.erdos_99.R2.H1.R1.H3.lean    the text of the ten files of SRC/SkeletonChain/, joined, cut down to the
+    site/Erdos99.erdos_99.R2.H2.R1.H3.lean    declarations that the proof of H3 uses and shortened by a script
+    site/Erdos99.erdos_99.R2.H1.R1.H4.lean    the text of SRC/Reduction/DensityBound.lean joined with
+    site/Erdos99.erdos_99.R2.H2.R1.H4.lean    SRC/Reduction/StepH4.lean
+
+All other Lean files are new. They use the declarations above through imports and do not copy them.
+
+What was changed (Apache License 2.0, section 4)
+-------------------------------------------------
+
+The text was converted from Lean 4.35.0-rc2 with the module system to Lean 4.33.1 without it, cut down to the
+declarations that the final theorems need, and given other module names and import lines; in the files of groups 2
+and 3 the namespaces were changed too. In the six files of group 1, the lemmas about optimal sets that feed the end
+of the proof were replaced by explicit hypotheses on one finite set; eight definitions were moved to
+SRC/SkeletonChain/Interface.lean; the density hypothesis c * D^2 <= n was weakened to c * D^2 <= n + 19 * D, with
+twelve proofs adapted; two hypotheses were removed, with two proofs replaced and three declarations deleted; and one
+structure was renamed. In SRC/Reduction/DensityBound.lean two lines of one proof were replaced because they fail with
+the pinned Mathlib, and two unused declarations were removed. The headers of the files of groups 2 and 3 name their
+changes in detail.
+
+One lemma of a reduction of the site lefttosolve.com
+----------------------------------------------------
+
+The lemma exists_dist_eq_diam of SRC/SkeletonChain/SkeletonEHyp.lean follows the lemma of the same name of the
+reduction Erdos99.erdos_99.R2, which is merged on the site: it has the same statement, with the set as an implicit
+argument, and the same proof up to small changes.
+
+    reductions/Erdos99.erdos_99.R2.lean of https://github.com/lefttosolve2/open-math-agents
+    by GitHub user sanchan (commit e175c2467aa5 of 28 Nov 2026, pull request 21595)
+    The repository is licensed under the Apache License, Version 2.0.
+
+The two files site/Erdos99.erdos_99.R2.H1.R1.H3.lean and site/Erdos99.erdos_99.R2.H2.R1.H3.lean contain this
+lemma too.
+
+Helper script
+-------------
+
+tools/oma_local_check.py was written in this project. Its list BANNED_SNAPSHOT is a copy of the list BANNED of
+tools/lint.py of the same repository of the site (commit 059bee8cd), and the body of its function
+strip_comments_snapshot is a copy of the body of the function strip_comments of that file.
