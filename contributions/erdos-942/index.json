@@ -1,0 +1,38 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "powerful_limsup.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "6e4a6630016c8afdf957de5d629b183ffc7a5141155b439c13775951028a247c",
+      "declarations": [
+        "Contribution.Erdos942.Full",
+        "Contribution.Erdos942.Powerful",
+        "Contribution.Erdos942.Powerful.decide",
+        "Contribution.Erdos942.erdos_942_h",
+        "Contribution.Erdos942.powerful_cube_mul_sq",
+        "Contribution.Erdos942.cube_mul_sq_ne",
+        "Contribution.Erdos942.abs_sub_lt_one_of_nat_floor_eq",
+        "Contribution.Erdos942.exists_large_h",
+        "Contribution.Erdos942.erdos_942_limsup"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "6e4a6630016c8afdf957de5d629b183ffc7a5141155b439c13775951028a247c/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-erdos942-erdos-942-97bce53cb22b6d8f6f24efa9b7793c8b-problem",
+  "reward_target_id": "fc-target:Erdos942.erdos_942",
+  "schema_version": 2,
+  "target": "erdos-942"
+}
