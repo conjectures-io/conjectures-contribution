@@ -1,5 +1,5 @@
 {
-  "contribution_count": 1,
+  "contribution_count": 2,
   "contributions": [
     {
       "added": "2026-12-14",
@@ -26,6 +26,29 @@
       "path": "8a41cb3a9f906dd1edae105340dc82c75cc7b419d33b40266a6d0ff643c1ce68/",
       "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
       "title": "Large-prime exclusions and a harmonic tail criterion that forces a gap of three"
+    },
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "gap_at_least_two.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "c668cd0e010e53d34bc918398f200a1eebe958ccccaaf02de724aed1e998bd12",
+      "declarations": [
+        "Contribution.Erdos287GapAtLeastTwo.max_gap",
+        "Contribution.Erdos287GapAtLeastTwo.two_adic_between",
+        "Contribution.Erdos287GapAtLeastTwo.no_consecutive_recip_sum",
+        "Contribution.Erdos287GapAtLeastTwo.gap_at_least_two"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "c668cd0e010e53d34bc918398f200a1eebe958ccccaaf02de724aed1e998bd12/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
     }
   ],
   "open": true,
