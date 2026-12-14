@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Is it true that for sufficiently large $n$, for any $\delta_k\in \{-1,0,1\}$, $$\left\lvert \sum_{1\leq k\leq n}\frac{\delta_k}{k}\right\rvert > \frac{1}{[1,\ldots,n]}$$ whenever the left-hand side is not zero?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`74f606cbf8f2`](74f606cbf8f28d230927ccff9aee374e5d9a1eab60dc7759b96a052b3d25c878/) | Separate exceptional harmonic LCM levels and prove long intervals of strict inequality | lemma | formalized | `Contribution.HarmonicSpacing.StrictAt`, `Contribution.HarmonicSpacing.index_dvd`, `Contribution.HarmonicSpacing.cleared`, `Contribution.HarmonicSpacing.residue` +19 | `5D5F3A…uZnR4K` |

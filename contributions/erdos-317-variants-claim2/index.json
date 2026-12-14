@@ -1,0 +1,52 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "script.lean",
+        "sources.md"
+      ],
+      "author": "5246ea79c39c8b090aeb9236a084517810f65c872d841a41e37a0f8e3be58546",
+      "coldkey": "5CMcGkjhsfp4SyLANfZK3Khoj6vmhAsVf7RUQsbbDYVuqZUG",
+      "contribution_id": "74f606cbf8f28d230927ccff9aee374e5d9a1eab60dc7759b96a052b3d25c878",
+      "declarations": [
+        "Contribution.HarmonicSpacing.StrictAt",
+        "Contribution.HarmonicSpacing.index_dvd",
+        "Contribution.HarmonicSpacing.cleared",
+        "Contribution.HarmonicSpacing.residue",
+        "Contribution.HarmonicSpacing.lcm_mono_dvd",
+        "Contribution.HarmonicSpacing.lcm_step",
+        "Contribution.HarmonicSpacing.highPrimes",
+        "Contribution.HarmonicSpacing.highProduct",
+        "Contribution.HarmonicSpacing.obstruction",
+        "Contribution.HarmonicSpacing.choose_small",
+        "Contribution.HarmonicSpacing.central_upper",
+        "Contribution.HarmonicSpacing.grow",
+        "Contribution.HarmonicSpacing.overhead",
+        "Contribution.HarmonicSpacing.high_product_lower",
+        "Contribution.HarmonicSpacing.separated",
+        "Contribution.HarmonicSpacing.across_prime",
+        "Contribution.HarmonicSpacing.one_side",
+        "Contribution.HarmonicSpacing.failures",
+        "Contribution.HarmonicSpacing.mem_failures",
+        "Contribution.HarmonicSpacing.failure_count",
+        "Contribution.HarmonicSpacing.runs",
+        "Contribution.HarmonicSpacing.density_zero",
+        "Contribution.HarmonicSpacing.distinct_levels"
+      ],
+      "hotkey": "5D5F3AUbf3nDt8gnAP9oyxNc1yZ6MFFN7t8TuDPJUquZnR4K",
+      "kind": "lemma",
+      "mode": "formalized",
+      "parents": [],
+      "path": "74f606cbf8f28d230927ccff9aee374e5d9a1eab60dc7759b96a052b3d25c878/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Separate exceptional harmonic LCM levels and prove long intervals of strict inequality"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-variants-claim2-50d20c05a438a39b4ebd6a094de7f111-problem",
+  "reward_target_id": "fc-target:Erdos317.erdos_317.variants.claim2",
+  "schema_version": 2,
+  "target": "erdos-317-variants-claim2"
+}
