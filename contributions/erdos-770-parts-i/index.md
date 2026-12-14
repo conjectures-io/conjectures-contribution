@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > For every prime `p`, does the density of integers with `h n = p` exist?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`db097b482342`](db097b482342d1f398a2e18a18dea3d0aa23c5a084eae98bae840e33f9374f6e/) | Untitled contribution | partial-proof | either | `Contribution.Erdos770.h`, `Contribution.Erdos770.dvd_pow_sub_one_iff_zmod`, `Contribution.Erdos770.no_prime_dvd_of_all_roots`, `Contribution.Erdos770.not_dvd_self_pow_sub_one` +3 | `5EsUJR…nnMeZV` |
