@@ -1,5 +1,5 @@
 {
-  "contribution_count": 1,
+  "contribution_count": 2,
   "contributions": [
     {
       "added": "2026-12-14",
@@ -42,6 +42,26 @@
       "path": "74f606cbf8f28d230927ccff9aee374e5d9a1eab60dc7759b96a052b3d25c878/",
       "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
       "title": "Separate exceptional harmonic LCM levels and prove long intervals of strict inequality"
+    },
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "claim2_inequality.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "ee6c81c165b386b0ee7ee93827a85029ff898e5e159a02d0aead623d0acccd1f",
+      "declarations": [
+        "Contribution.Erdos317.claim2_inequality"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "ee6c81c165b386b0ee7ee93827a85029ff898e5e159a02d0aead623d0acccd1f/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
     }
   ],
   "open": true,
