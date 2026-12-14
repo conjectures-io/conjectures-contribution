@@ -1,0 +1,32 @@
+{
+  "contribution_id": "d1d0557a34dbf4c28a5a9c46d2cfa1f6cc4fff06f9d83a4c5fa1022e2d66cdd3",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "a490e5b4c2527a0f6dea7b45c04574d571a537707f44b062d9a14db9ef1515b2",
+        "size": 13232
+      },
+      {
+        "name": "sources.md",
+        "sha256": "1b87f2956fca8e0384a6aa1fac9e9b439b96e61fc7a25e6a9b34a78c2b3e234e",
+        "size": 3009
+      }
+    ],
+    "author": "7e3789eb3cc7e9b916e8781dfd384d1dc163e7a1225161b51bea69319feedcda",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5Ev9keMB9wxd8bXkWhxeri2hzGQPEBxMSzj9rP4tZnbyvyLL",
+      "hotkey": "5GbmkHu33GWNZNmzKjDboeBPexUPCfRz3tZPudsAoJGYNFks"
+    },
+    "reward_target_id": "fc-target:Erdos44.erdos_44",
+    "schema_version": 1,
+    "target": "erdos-44",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Sidon extensions by shared-gap pruning and triple covers, with a finite sum decoder"
+  },
+  "reward_signature": "66831823a545a4dbfd8b2e7e447ea9bbe3b6a929bcac875297348dabb760846e60899d000df3b06022ecf6a92b7c6975a5fbed88259a3b96a007424a5ef1a982",
+  "signature": "bd31b32dffa8d473899489f91ae4fdd7b30bab17d5c0f1b519233077277abeac0f79e8a57a36ac5c945e93a743d4d1faab7f9c3f52dd9ce6119f8ca111194b0b"
+}
