@@ -1,0 +1,57 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "erdos85_bounds.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "55fad48be5900e63abeeaf0cbed995240690a055c0d56d0da7ff5260a27c238f",
+      "declarations": [
+        "Contribution.Erdos85.f",
+        "Contribution.Erdos85.minDegree_congr_dec",
+        "Contribution.Erdos85.f_le_of_forall",
+        "Contribution.Erdos85.f_le_self",
+        "Contribution.Erdos85.lt_f_of_c4_free",
+        "Contribution.Erdos85.copy_cycleGraph4_of_four",
+        "Contribution.Erdos85.c4_free_iff_common_neighbors_le_one",
+        "Contribution.Erdos85.reiman_cherry_bound",
+        "Contribution.Erdos85.reiman_minDegree_bound",
+        "Contribution.Erdos85.f_le_of_reiman",
+        "Contribution.Erdos85.eq_of_testBit_of_atMostOneBit",
+        "Contribution.Erdos85.bitGraph",
+        "Contribution.Erdos85.instDecidableBitGraph",
+        "Contribution.Erdos85.lt_f_of_bitMask",
+        "Contribution.Erdos85.f_one_eq",
+        "Contribution.Erdos85.f_two_eq",
+        "Contribution.Erdos85.f_three_eq",
+        "Contribution.Erdos85.four_adj_of_not_adj",
+        "Contribution.Erdos85.four_adj_or_adj",
+        "Contribution.Erdos85.four_verts_c4",
+        "Contribution.Erdos85.f_four_eq",
+        "Contribution.Erdos85.f_drop_at_three",
+        "Contribution.Erdos85.f_five_eq",
+        "Contribution.Erdos85.f_six_eq",
+        "Contribution.Erdos85.f_ten_eq",
+        "Contribution.Erdos85.f_fifteen_eq",
+        "Contribution.Erdos85.f_sixteen_eq",
+        "Contribution.Erdos85.f_fifteen_eq_sixteen"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "55fad48be5900e63abeeaf0cbed995240690a055c0d56d0da7ff5260a27c238f/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-erdos85-erdos-85-f76b9b478f670191b8fc61ded0f0aba8-problem",
+  "reward_target_id": "fc-target:Erdos85.erdos_85",
+  "schema_version": 2,
+  "target": "erdos-85"
+}

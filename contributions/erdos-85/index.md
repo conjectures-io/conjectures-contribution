@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Is it true that, for all large $n$, $f(n + 1) \ge f(n)$?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`55fad48be590`](55fad48be5900e63abeeaf0cbed995240690a055c0d56d0da7ff5260a27c238f/) | Untitled contribution | partial-proof | either | `Contribution.Erdos85.f`, `Contribution.Erdos85.minDegree_congr_dec`, `Contribution.Erdos85.f_le_of_forall`, `Contribution.Erdos85.f_le_self` +24 | `5EsUJR…nnMeZV` |
