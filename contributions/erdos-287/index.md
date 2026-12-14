@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Let $k\geq2$. Is it true that, for any distinct integers $1 < n_1 < \cdots < n_k$ such that $\sum_{i=1}^k \frac{1}{n_i} = 1$, we must have $\max(n_{i+1} - n_i) \geq 3$?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`8a41cb3a9f90`](8a41cb3a9f906dd1edae105340dc82c75cc7b419d33b40266a6d0ff643c1ce68/) | Large-prime exclusions and a harmonic tail criterion that forces a gap of three | lemma | formalized | `Contribution.Erdos287Tail.maxGap`, `Contribution.Erdos287Tail.above_pair`, `Contribution.Erdos287Tail.tail_budget`, `Contribution.Erdos287Tail.gap_of_removed_count` +3 | `5D5F3A…uZnR4K` |
