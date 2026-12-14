@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > It is conjectured that the correct bound is $$ |E(r)| = O\left(r^{1/2 + o(1)}\right) $$ [Ha59] Hardy, G. H. (1959). _Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work_(3rd ed.). New York: Chelsea Publishing Company. p. 67 See also https://arxiv.org/abs/2305.03549
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`73a2852a7e3e`](73a2852a7e3e41efa53163a89d4401a119353b8f8012fd40fbb8b84b70506ee8/) | Untitled contribution | partial-proof | either | `Contribution.GaussCircleProblem.N`, `Contribution.GaussCircleProblem.E`, `Contribution.GaussCircleProblem.latticeFinset`, `Contribution.GaussCircleProblem.abs_le_of_sq_le_natCast` +46 | `5EsUJR…nnMeZV` |
