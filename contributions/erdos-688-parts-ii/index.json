@@ -1,0 +1,55 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "sources.md",
+        "upper_bound.lean"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "18d05d8969d4ae5d7a6719502d3a004f37dbb8ccf6b66b3534e285a54f08cfcb",
+      "declarations": [
+        "Erdos688.Erdos688Prop",
+        "Erdos688.epsilonFunction",
+        "Erdos688.erdos688Prop_anti",
+        "Erdos688.erdos688Prop_lt_one",
+        "Erdos688.bddAbove_erdos688Prop",
+        "Erdos688.erdos688Prop_zero_of_exists",
+        "Erdos688.epsilonFunction_nonneg",
+        "Erdos688.epsilonFunction_le_one",
+        "Erdos688.epsilonFunction_le_of_not_prop",
+        "Erdos688.card_modEq_Icc_le_ceil",
+        "Erdos688.erdos688Prop_card_le_sum_ceil",
+        "Erdos688.erdos688Prop_card_le_sum_div_add_one",
+        "Erdos688.erdos688Prop_one_le_sum_inv_add_pi",
+        "Erdos688.mertensFirst",
+        "Erdos688.card_multiples_Icc",
+        "Erdos688.sum_Icc_log_eq_sum_floor_mul_vonMangoldt",
+        "Erdos688.mul_log_sub_le_sum_log",
+        "Erdos688.sum_log_le_mul_log",
+        "Erdos688.abs_sum_vonMangoldt_div_sub_log_le",
+        "Erdos688.sqrt_div_mul_succ_le_telescope",
+        "Erdos688.sum_not_prime_vonMangoldt_div_le",
+        "Erdos688.mertens_first",
+        "Erdos688.mertens_second_interval_upper",
+        "Erdos688.not_erdos688Prop_eventually",
+        "Erdos688.eventually_epsilonFunction_le",
+        "Erdos688.limsup_epsilonFunction_le_exp_neg_one"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "idea",
+      "mode": "formalized",
+      "parents": [],
+      "path": "18d05d8969d4ae5d7a6719502d3a004f37dbb8ccf6b66b3534e285a54f08cfcb/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-parts-ii-5edeb0e44729b02d06db4991c435a92d-problem",
+  "reward_target_id": "fc-target:Erdos688.erdos_688.parts.ii",
+  "schema_version": 2,
+  "target": "erdos-688-parts-ii"
+}
