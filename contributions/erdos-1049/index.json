@@ -1,0 +1,62 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "license.txt",
+        "script.lean",
+        "sources.md"
+      ],
+      "author": "d167f8dbd8e4579f77b15ace06920eed87060b2f18e0841ac6b80f3c350312c4",
+      "coldkey": "5DyibFAjx9h7JjvrUn9FPDe3DAa7msyhBEX18V6utPE6nQ7n",
+      "contribution_id": "67a2c0f4c3a753caf7fb142a8aa446bdf7c89de94695071a33cc52900bc3afd6",
+      "declarations": [
+        "Contribution.Erdos1049Pade.qbin",
+        "Contribution.Erdos1049Pade.qbin_zero_right",
+        "Contribution.Erdos1049Pade.qbin_zero_succ",
+        "Contribution.Erdos1049Pade.qbin_succ_succ",
+        "Contribution.Erdos1049Pade.qbin_eq_zero_aux",
+        "Contribution.Erdos1049Pade.qbin_eq_zero_of_lt",
+        "Contribution.Erdos1049Pade.qbin_self",
+        "Contribution.Erdos1049Pade.qbin_mul_prod_aux",
+        "Contribution.Erdos1049Pade.qbin_mul_prod",
+        "Contribution.Erdos1049Pade.gauss",
+        "Contribution.Erdos1049Pade.legCoef",
+        "Contribution.Erdos1049Pade.legG",
+        "Contribution.Erdos1049Pade.legVal",
+        "Contribution.Erdos1049Pade.legVal_eq",
+        "Contribution.Erdos1049Pade.two_mul_choose_two",
+        "Contribution.Erdos1049Pade.two_mul_choose_two_add",
+        "Contribution.Erdos1049Pade.degTerm",
+        "Contribution.Erdos1049Pade.degTerm_diag",
+        "Contribution.Erdos1049Pade.choose_two_add",
+        "Contribution.Erdos1049Pade.degTerm_add_gap",
+        "Contribution.Erdos1049Pade.one_lt_ratBase",
+        "Contribution.Erdos1049Pade.Qpow_lt_Ppow",
+        "Contribution.Erdos1049Pade.sub_pow_pos",
+        "Contribution.Erdos1049Pade.Cexp",
+        "Contribution.Erdos1049Pade.factor_rat",
+        "Contribution.Erdos1049Pade.gauss_rat",
+        "Contribution.Erdos1049Pade.legCoefZ",
+        "Contribution.Erdos1049Pade.legCoef_rat",
+        "Contribution.Erdos1049Pade.gaussian_mod_base_den",
+        "Contribution.Erdos1049Pade.pade_leading_coefficient_unit",
+        "Contribution.Erdos1049Pade.pade_denominator_exact",
+        "Contribution.Erdos1049Pade.three_halves_pade_denominator"
+      ],
+      "hotkey": "5HK8D6mN5RuJx2qLgWufcJrJL2yX151uiQRVjPqUZdig4992",
+      "kind": "lemma",
+      "mode": "formalized",
+      "parents": [],
+      "path": "67a2c0f4c3a753caf7fb142a8aa446bdf7c89de94695071a33cc52900bc3afd6/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Exact reduced denominator of the Van Assche Pad\u00e9 coefficient at rational bases"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-erdos1049-erdos-1049-9eab892357fd8ab5d0b23a372df1f29f-problem",
+  "reward_target_id": "fc-target:Erdos1049.erdos_1049",
+  "schema_version": 2,
+  "target": "erdos-1049"
+}
