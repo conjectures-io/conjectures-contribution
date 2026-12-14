@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > For sufficiently large n, is it the case that any set of n points with minimum distance $1$ that minimizes diameter must contain an equilateral triangle of side length 1?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`1f3ca2d26500`](1f3ca2d265000d398d199cdc2b6e588daae43bfc7564f32bab514c3e2026a787/) | Simultaneous unit-component translations force a balanced diameter inside one component | lemma | formalized | `Contribution.ComponentShortening.E99.Release.windSum`, `Contribution.ComponentShortening.E99.Release.polyline`, `Contribution.ComponentShortening.E99.Release.head_mem_polyline`, `Contribution.ComponentShortening.E99.Release.unitDir` +82 | `5GE1jG…BNfTye` |
