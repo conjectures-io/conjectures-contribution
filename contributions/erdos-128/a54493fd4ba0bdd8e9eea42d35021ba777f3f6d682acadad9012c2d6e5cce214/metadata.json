@@ -1,0 +1,37 @@
+{
+  "contribution_id": "a54493fd4ba0bdd8e9eea42d35021ba777f3f6d682acadad9012c2d6e5cce214",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "apache-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size": 11358
+      },
+      {
+        "name": "sources.md",
+        "sha256": "959806465776f2d26fe018e741aeda58d89742373222fcb22f186d8f2e9c6be9",
+        "size": 3361
+      },
+      {
+        "name": "sparsehalf.lean",
+        "sha256": "577e6cdc12964c64ea311218ff2422c17312c9cbbe271911871888f1b2a577a5",
+        "size": 17451
+      }
+    ],
+    "author": "895afd8c06b90a86a53ed7b89a89ad0676f665b8a357e84edda614e1acab4dee",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5ER6FVojTTLknW3Q9g3ws7L6zV7CSkGrzHQpG2Lptny2kz2z",
+      "hotkey": "5GE1jG6ez8MNm3jyUfwWtBbqJbqAqADbKTLJBMBoZFBNfTye"
+    },
+    "reward_target_id": "fc-target:Erdos128.erdos_128",
+    "schema_version": 1,
+    "target": "erdos-128",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Sparse halves via common-neighbor bounds: a 3% threshold and an exact integer test"
+  },
+  "reward_signature": "2e2cda64c768ad0736011abf15a4f7c7d4204cc0e4e9b97a3957dbfde1bde8511f7a38d72edf8f4007b8a3424b3fa715b545c00f4680fa161af890fc877a568a",
+  "signature": "19ec30d552f792d3de0b669f424c78f6e157d291585e8a33997061295453946ef1ec643199b20c676749a7fd04f75ab54c877e036836e39de583792868cfe70b"
+}
