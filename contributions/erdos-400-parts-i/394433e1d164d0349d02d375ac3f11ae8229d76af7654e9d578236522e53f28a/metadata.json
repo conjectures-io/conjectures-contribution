@@ -1,0 +1,32 @@
+{
+  "contribution_id": "394433e1d164d0349d02d375ac3f11ae8229d76af7654e9d578236522e53f28a",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "bb99d7775d2a7bc75a821dd0358a19cbb6ac633d114525ff258b7cb2bc7c6f2f",
+        "size": 48456
+      },
+      {
+        "name": "sources.md",
+        "sha256": "710d37f4f21e2e71bdeaee260a1f2c3f1d5a35cd5a428d962d245957a5a875c9",
+        "size": 3918
+      }
+    ],
+    "author": "5246ea79c39c8b090aeb9236a084517810f65c872d841a41e37a0f8e3be58546",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CMcGkjhsfp4SyLANfZK3Khoj6vmhAsVf7RUQsbbDYVuqZUG",
+      "hotkey": "5D5F3AUbf3nDt8gnAP9oyxNc1yZ6MFFN7t8TuDPJUquZnR4K"
+    },
+    "reward_target_id": "fc-target:Erdos400.erdos_400.parts.i",
+    "schema_version": 1,
+    "target": "erdos-400-parts-i",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Constructive lower bound for factorial excess with a linear error in the summatory estimate"
+  },
+  "reward_signature": "30d811a4d6a67de2317fe4d7bb46b8bbb74db63db218ba72c77da2f09bbebb4999fa5ba6218ec718c7463f84b0c36e742a915412a38567a9240639c488c6708b",
+  "signature": "a343f1e02f0c57dfd8e7c0d769a9244c4f2b92284f300cb13ec975b49132a848e88d9fecf21414017abf6629b239969ac440370e3b6dd6cf49ad9828f66f5605"
+}
