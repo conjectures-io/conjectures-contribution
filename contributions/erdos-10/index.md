@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Is there some $k$ such that every integer is the sum of a prime and at most $k$ powers of $2$?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`962bfa120b7b`](962bfa120b7b3e822707c1c11760380a95099faa189434d477c89c6c1d531faa/) | Untitled contribution | partial-proof | either | `Contribution.Erdos10.sumPrimeAndTwoPows`, `Contribution.Erdos10.pow2_mod_16`, `Contribution.Erdos10.two_pow_sum_card_le_two_mod_16`, `Contribution.Erdos10.pow2_mod_two_of_ne_zero` +28 | `5EsUJR…nnMeZV` |

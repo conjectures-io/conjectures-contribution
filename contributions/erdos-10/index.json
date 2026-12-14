@@ -1,0 +1,61 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "erdos10_variants.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "962bfa120b7b3e822707c1c11760380a95099faa189434d477c89c6c1d531faa",
+      "declarations": [
+        "Contribution.Erdos10.sumPrimeAndTwoPows",
+        "Contribution.Erdos10.pow2_mod_16",
+        "Contribution.Erdos10.two_pow_sum_card_le_two_mod_16",
+        "Contribution.Erdos10.pow2_mod_two_of_ne_zero",
+        "Contribution.Erdos10.covering_exhaust_24",
+        "Contribution.Erdos10.pow2_mod_period",
+        "Contribution.Erdos10.erdosM",
+        "Contribution.Erdos10.erdosN",
+        "Contribution.Erdos10.erdosM_mod_16",
+        "Contribution.Erdos10.not_prime_of_covering",
+        "Contribution.Erdos10.erdosN_not_mem_two_pows",
+        "Contribution.Erdos10.erdos_10_two_pows",
+        "Contribution.Erdos10.pow2Mod512Val",
+        "Contribution.Erdos10.no_triple_mod_512",
+        "Contribution.Erdos10.pow2_mod_512_exists",
+        "Contribution.Erdos10.two_pow_sum_card_le_three_mod_512",
+        "Contribution.Erdos10.exp_le_30",
+        "Contribution.Erdos10.wit2",
+        "Contribution.Erdos10.wit3",
+        "Contribution.Erdos10.checkWit2Aux",
+        "Contribution.Erdos10.checkWit3Row",
+        "Contribution.Erdos10.checkWit3All",
+        "Contribution.Erdos10.checkWit2_eq_true",
+        "Contribution.Erdos10.checkWit3_eq_true",
+        "Contribution.Erdos10.checkWit2Aux_sound",
+        "Contribution.Erdos10.checkWit3Row_sound",
+        "Contribution.Erdos10.checkWit3All_sound",
+        "Contribution.Erdos10.not_prime_wit2",
+        "Contribution.Erdos10.not_prime_wit3",
+        "Contribution.Erdos10.erdos_10_grechuk_example",
+        "Contribution.Erdos10.sumPrimeAndTwoPows_mono",
+        "Contribution.Erdos10.erdos_10_false_for_k_le_three"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "962bfa120b7b3e822707c1c11760380a95099faa189434d477c89c6c1d531faa/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-erdos10-erdos-10-ef2414967c85aa9fd8d066e66761f9b3-problem",
+  "reward_target_id": "fc-target:Erdos10.erdos_10",
+  "schema_version": 2,
+  "target": "erdos-10"
+}
