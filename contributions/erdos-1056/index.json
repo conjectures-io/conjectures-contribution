@@ -1,0 +1,46 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "erdos1056_witnesses_k9_to_12.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "045c1addf232546da1f40039e31858250d3580b5f9dc560bf5b266f3419469ce",
+      "declarations": [
+        "Contribution.Erdos1056K9To12.AllModProdEqualsOne",
+        "Contribution.Erdos1056K9To12.prodBlock16",
+        "Contribution.Erdos1056K9To12.prodSmall",
+        "Contribution.Erdos1056K9To12.prodBlocks",
+        "Contribution.Erdos1056K9To12.prodModFast",
+        "Contribution.Erdos1056K9To12.checkAll",
+        "Contribution.Erdos1056K9To12.prod_Ico_eight",
+        "Contribution.Erdos1056K9To12.prod_Ico_sixteen_mod",
+        "Contribution.Erdos1056K9To12.prod_Ico_small_mod",
+        "Contribution.Erdos1056K9To12.prod_Ico_blocks_mod",
+        "Contribution.Erdos1056K9To12.prod_Ico_fast_mod",
+        "Contribution.Erdos1056K9To12.allModProdEqualsOne_of_checkAll",
+        "Contribution.Erdos1056K9To12.erdos_1056_k9",
+        "Contribution.Erdos1056K9To12.erdos_1056_k10",
+        "Contribution.Erdos1056K9To12.erdos_1056_k11",
+        "Contribution.Erdos1056K9To12.erdos_1056_k12",
+        "Contribution.Erdos1056K9To12.erdos_1056_nine_to_twelve"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "045c1addf232546da1f40039e31858250d3580b5f9dc560bf5b266f3419469ce/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-erdos1056-erdos-1056-5c79f508838ece3187d1d0dda6af8d67-problem",
+  "reward_target_id": "fc-target:Erdos1056.erdos_1056",
+  "schema_version": 2,
+  "target": "erdos-1056"
+}
