@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Are there any $2$-full $n$ such that $n+1$ is $3$-full?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`15bdabd005eb`](15bdabd005eb19067ec010a83f53e8bb4be166b15cd9fa5020d63d31796dde96/) | Reduce two explicit Erdős 366 candidates to squarefullness and exclude a third by exact valuation | partial-proof | formalized | `Contribution.Erdos366.QuadraticDescent.full_two_iff_core_dvd`, `Contribution.Erdos366.QuadraticDescent.full_three_mul_square_iff`, `Contribution.Erdos366.QuadraticDescent.Pell79.unitStep`, `Contribution.Erdos366.QuadraticDescent.Pell79.roots` +28 | `5GVjqK…PT9Zfk` |
