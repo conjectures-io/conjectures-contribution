@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Can the product of an arithmetic progression of positive integers $n, n + d, ..., n + (k - 1)d$ of length ≥ 4, with $(n, d) = 1$, be a perfect power?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`ded84781b7d0`](ded84781b7d0d705cd8a0c07f05f3c64b3f505aef83234582eeae332aa06c324/) | Untitled contribution | partial-proof | either | `Contribution.Erdos672APReduction.ap_term_pos`, `Contribution.Erdos672APReduction.ap_pairwise_gcd_dvd`, `Contribution.Erdos672APReduction.ap_prime_unique_term`, `Contribution.Erdos672APReduction.padicValNat_finset_prod` +94 | `5EsUJR…nnMeZV` |
