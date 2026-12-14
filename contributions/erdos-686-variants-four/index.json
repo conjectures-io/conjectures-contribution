@@ -1,5 +1,5 @@
 {
-  "contribution_count": 7,
+  "contribution_count": 8,
   "contributions": [
     {
       "added": "2026-09-01",
@@ -253,6 +253,42 @@
       "path": "951dcfa511fe294dab5fc36209f3a17f798c7b72726b2a10e49c4ce3e31b662f/",
       "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
       "title": "Length-eight and length-twelve exclusions for ratio 4"
+    },
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "script.lean",
+        "sources.md"
+      ],
+      "author": "7ec9ad020f51beb7fe02be4ff62e2bf33ce53b7f1a2ad00e5fe2ff7f27b65b77",
+      "coldkey": "5FRhqAyr11YQsChsxKKQcjkYnk5eeN9F64AEDZwm3GJpGFyT",
+      "contribution_id": "15a2eb2d48032cb8db044c65df0441151c50bf7ba50ee9aa84b66e6361c04942",
+      "declarations": [
+        "Contribution.Erdos686FourSixteen.block",
+        "Contribution.Erdos686FourSixteen.approx",
+        "Contribution.Erdos686FourSixteen.err",
+        "Contribution.Erdos686FourSixteen.identity",
+        "Contribution.Erdos686FourSixteen.block_mono",
+        "Contribution.Erdos686FourSixteen.err_mono",
+        "Contribution.Erdos686FourSixteen.small_error",
+        "Contribution.Erdos686FourSixteen.big_block",
+        "Contribution.Erdos686FourSixteen.big_err",
+        "Contribution.Erdos686FourSixteen.large_exclusion",
+        "Contribution.Erdos686FourSixteen.bracket",
+        "Contribution.Erdos686FourSixteen.row",
+        "Contribution.Erdos686FourSixteen.finite_certificate",
+        "Contribution.Erdos686FourSixteen.no_ratio_four",
+        "Contribution.Erdos686FourSixteen.no_ratio_four_sixteen"
+      ],
+      "hotkey": "5GVjqK3jQThn9S6uVWCVryujVtbNFMvGhCwpCCkvn2PT9Zfk",
+      "kind": "partial-proof",
+      "mode": "counterexample",
+      "parents": [
+        "1781fb0179596ab1bc3ac691fd30d55ce83f5ea6123ccfe7dc4659d3790ee100"
+      ],
+      "path": "15a2eb2d48032cb8db044c65df0441151c50bf7ba50ee9aa84b66e6361c04942/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Exclude multiplier 4 for length sixteen, for all offsets"
     }
   ],
   "open": true,
