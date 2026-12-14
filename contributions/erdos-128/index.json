@@ -1,0 +1,53 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "apache-2.0.txt",
+        "sources.md",
+        "sparsehalf.lean"
+      ],
+      "author": "895afd8c06b90a86a53ed7b89a89ad0676f665b8a357e84edda614e1acab4dee",
+      "coldkey": "5ER6FVojTTLknW3Q9g3ws7L6zV7CSkGrzHQpG2Lptny2kz2z",
+      "contribution_id": "a54493fd4ba0bdd8e9eea42d35021ba777f3f6d682acadad9012c2d6e5cce214",
+      "declarations": [
+        "Contribution.SparseHalf.inducedCount",
+        "Contribution.SparseHalf.sum_erase_count",
+        "Contribution.SparseHalf.thin_count",
+        "Contribution.SparseHalf.half_average",
+        "Contribution.SparseHalf.codegree_sum",
+        "Contribution.SparseHalf.codegree_row",
+        "Contribution.SparseHalf.walk_bound",
+        "Contribution.SparseHalf.demand",
+        "Contribution.SparseHalf.pairs",
+        "Contribution.SparseHalf.feasible",
+        "Contribution.SparseHalf.combine",
+        "Contribution.SparseHalf.small_range",
+        "Contribution.SparseHalf.pairs_upper",
+        "Contribution.SparseHalf.demand_lower",
+        "Contribution.SparseHalf.asymptotic",
+        "Contribution.SparseHalf.large_range",
+        "Contribution.SparseHalf.lower_count",
+        "Contribution.SparseHalf.order_four",
+        "Contribution.SparseHalf.sparse_of_infeasible",
+        "Contribution.SparseHalf.small_order_bound",
+        "Contribution.SparseHalf.sparse_half_low_codegree",
+        "Contribution.SparseHalf.forced_pair",
+        "Contribution.SparseHalf.forced_fan"
+      ],
+      "hotkey": "5GE1jG6ez8MNm3jyUfwWtBbqJbqAqADbKTLJBMBoZFBNfTye",
+      "kind": "partial-proof",
+      "mode": "formalized",
+      "parents": [],
+      "path": "a54493fd4ba0bdd8e9eea42d35021ba777f3f6d682acadad9012c2d6e5cce214/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Sparse halves via common-neighbor bounds: a 3% threshold and an exact integer test"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-erdos128-erdos-128-b42b94db6a65eb7b5236d10e0b0848e4-problem",
+  "reward_target_id": "fc-target:Erdos128.erdos_128",
+  "schema_version": 2,
+  "target": "erdos-128"
+}
