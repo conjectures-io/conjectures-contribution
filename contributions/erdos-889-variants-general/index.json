@@ -1,0 +1,43 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "erdos889_v0_gt_1.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "9ce2e9944f0ab80ded313dded052c7e607b64cf9036a129b6c2be888b1d0a066",
+      "declarations": [
+        "Contribution.Erdos889.v",
+        "Contribution.Erdos889.v\u2080",
+        "Contribution.Erdos889.one_lt_v0_of_two_le_v",
+        "Contribution.Erdos889.two_le_v_of_two_primes",
+        "Contribution.Erdos889.prime_pow_of_primeFactors_subset",
+        "Contribution.Erdos889.three_pow_four_mul_mod_16",
+        "Contribution.Erdos889.three_pow_four_mul_mod_5",
+        "Contribution.Erdos889.two_pow_add_one_ne_three_pow",
+        "Contribution.Erdos889.three_dvd_two_pow_odd_add_one",
+        "Contribution.Erdos889.odd_two_pow_add_one_two_odd_primes",
+        "Contribution.Erdos889.eq_two_pow_of_even_primeFactors_lt_two",
+        "Contribution.Erdos889.one_lt_v0_small_k0",
+        "Contribution.Erdos889.one_lt_v0_small_k1",
+        "Contribution.Erdos889.erdos_889_v0_gt_1"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "9ce2e9944f0ab80ded313dded052c7e607b64cf9036a129b6c2be888b1d0a066/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-variants-general-d1cfd1d867edb8179887097d93a3ad49-problem",
+  "reward_target_id": "fc-target:Erdos889.erdos_889.variants.general",
+  "schema_version": 2,
+  "target": "erdos-889-variants-general"
+}
