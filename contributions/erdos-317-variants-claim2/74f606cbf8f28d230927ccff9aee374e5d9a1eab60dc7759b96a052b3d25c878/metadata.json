@@ -1,0 +1,32 @@
+{
+  "contribution_id": "74f606cbf8f28d230927ccff9aee374e5d9a1eab60dc7759b96a052b3d25c878",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "cbb79ff91fca53fcb05c3f7d6d427ad7c7484ad12d713e551b493dbf5b162f60",
+        "size": 23047
+      },
+      {
+        "name": "sources.md",
+        "sha256": "bdc18e932e0e07d884522ebb33446b0346ce647b9784272121d72d289a8c9f3c",
+        "size": 4084
+      }
+    ],
+    "author": "5246ea79c39c8b090aeb9236a084517810f65c872d841a41e37a0f8e3be58546",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CMcGkjhsfp4SyLANfZK3Khoj6vmhAsVf7RUQsbbDYVuqZUG",
+      "hotkey": "5D5F3AUbf3nDt8gnAP9oyxNc1yZ6MFFN7t8TuDPJUquZnR4K"
+    },
+    "reward_target_id": "fc-target:Erdos317.erdos_317.variants.claim2",
+    "schema_version": 1,
+    "target": "erdos-317-variants-claim2",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Separate exceptional harmonic LCM levels and prove long intervals of strict inequality"
+  },
+  "reward_signature": "ea7e1b148d3f92c1ad22b8bc7e1499bd7f7c91090f8d85ca182eb5808453cb21ea693592a1f0ad5bbcc79834db335f10ae92f71c30d66daa4b0f112290d51385",
+  "signature": "45229e0cc6162310de47c41d4206d935505bdae7917ea471dc9ca718124bde86f3041df0a43bebf6f71aea3f9593cdac4c273a455a13df23f6a2d34e9e445205"
+}
