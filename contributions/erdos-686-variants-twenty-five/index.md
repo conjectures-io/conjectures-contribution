@@ -8,7 +8,7 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Can $25$ be written as $$25=\frac{\prod_{1\leq i\leq k}(m+i)}{\prod_{1\leq i\leq k}(n+i)}$$ for some $k≥2$ and $m≥n+k$?
 
-## Contributions (5)
+## Contributions (6)
 
 | # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,3 +17,4 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 | 3 | 2026-11-03 | [`e1fb33970c1f`](e1fb33970c1f18dde8fb7d314a9fc2344ec6ad84a7009552171c99e3e8b37f38/) | No ratio 25 for blocks of length two or four | partial-proof | counterexample | `Contribution.Erdos686TwentyFive.square_gap_twenty_five`, `Contribution.Erdos686TwentyFive.length_two_twenty_five`, `Contribution.Erdos686TwentyFive.length_four_twenty_five`, `Contribution.Erdos686TwentyFive.no_ratio_twenty_five_two` +1 | `5CPFYK…LBrhbS` |
 | 4 | 2026-12-14 | [`03c34a84a84b`](03c34a84a84b99dfc114ac1d930786d448042391a8bd4520739babed1645af28/) | Untitled contribution | idea | either | `Contribution.Erdos686GeneralOddKTwentyFive.int_prod_le_prod`, `Contribution.Erdos686GeneralOddKTwentyFive.int_prod_lt_prod`, `Contribution.Erdos686GeneralOddKTwentyFive.P_odd`, `Contribution.Erdos686GeneralOddKTwentyFive.left_half_prod_odd` +185 | `5EsUJR…nnMeZV` |
 | 5 | 2026-12-14 | [`b7ab3d4e251b`](b7ab3d4e251bb33f879598d14267d961572f9cb9318fef3bfe056a1321cd8c9f/) | Untitled contribution | idea | either | `Contribution.Erdos686EvenKFinitenessTwentyFive.P_even`, `Contribution.Erdos686EvenKFinitenessTwentyFive.left_half_prod`, `Contribution.Erdos686EvenKFinitenessTwentyFive.right_half_prod`, `Contribution.Erdos686EvenKFinitenessTwentyFive.midpoint_prod_general` +55 | `5EsUJR…nnMeZV` |
+| 6 | 2026-12-14 | [`e8a1a70fd128`](e8a1a70fd128b23c46e042b7b08a1e53d54612abcbc840d5a34612a49f9a57bc/) | Untitled contribution | partial-proof | counterexample | `Contribution.Erdos686EvenKLeadingNegTwentyFive.degR`, `Contribution.Erdos686EvenKLeadingNegTwentyFive.degR_lt`, `Contribution.Erdos686EvenKLeadingNegTwentyFive.degR_add_eq`, `Contribution.Erdos686EvenKLeadingNegTwentyFive.P_even_poly` +113 | `5EsUJR…nnMeZV` |
