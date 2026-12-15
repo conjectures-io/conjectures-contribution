@@ -1,0 +1,34 @@
+{
+  "contribution_id": "bb1ce701f8d592aeb63782c4b5ca283d9cd238211842b8e8ce4c76ac9494ae5e",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "7ba9f8cbed676fa430215e4c0725a35c4017b7376da3066d3066bdd3232a67dc",
+        "size": 112166
+      },
+      {
+        "name": "sources.md",
+        "sha256": "107b8eebaf63d921e43a21f9ac41f9ea5d87dce39948479caac8789112f8601f",
+        "size": 24778
+      }
+    ],
+    "author": "8d74bdba717ffbd9808e049200cdb670c6c953cfbf4e6feefde8e4fcabe870a5",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [
+      "da0f753c24cd3050928a0f61f595be5afc0a841ddcdcc5b2c66a3f57c95da24e"
+    ],
+    "reward": {
+      "coldkey": "5FRhqAyr11YQsChsxKKQcjkYnk5eeN9F64AEDZwm3GJpGFyT",
+      "hotkey": "5GVjqK3jQThn9S6uVWCVryujVtbNFMvGhCwpCCkvn2PT9Zfk"
+    },
+    "reward_target_id": "fc-target:Erdos1192.erdos_1192",
+    "schema_version": 1,
+    "target": "erdos-1192",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Linear square mean and high coverage in every logarithmic progression, with a bound on cyclic lifts"
+  },
+  "reward_signature": "74bd6db7489047fa3819e6f23de3328209b3567e3d23f5543da28d31a1b7c94aca43d44f7851bc6b963e50ff460b471c20a2ecc1f58b268669671fe7a83a1489",
+  "signature": "a90ea192c1ac19d08e3327c8fb92802983a7a6f6fb186f1060c6c23973745535901dc29ca2cd23af18b2b719f99af38a9df6d2a0280043a758b51b0da7ccde0d"
+}
