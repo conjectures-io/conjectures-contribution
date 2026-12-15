@@ -8,7 +8,7 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Can $4$ be written as $$4=\frac{\prod_{1\leq i\leq k}(m+i)}{\prod_{1\leq i\leq k}(n+i)}$$ for some $k≥2$ and $m≥n+k$?
 
-## Contributions (8)
+## Contributions (9)
 
 | # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,3 +20,4 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 | 6 | 2026-11-03 | [`2ee6f40be828`](2ee6f40be82839b162c006fcfa60c75943012772de6a0de7b91a500fb0a1382b/) | Length-five primitive sextic reduction with square recovery for ratios 4 and 25 | lemma | counterexample | `Contribution.Erdos686Five.F`, `Contribution.Erdos686Five.A`, `Contribution.Erdos686Five.B`, `Contribution.Erdos686Five.C` +14 | `5CPFYK…LBrhbS` |
 | 7 | 2026-11-03 | [`951dcfa511fe`](951dcfa511fe294dab5fc36209f3a17f798c7b72726b2a10e49c4ce3e31b662f/) | Length-eight and length-twelve exclusions for ratio 4 | partial-proof | counterexample | `Contribution.Erdos686EightTwelveFour.square_gap_force`, `Contribution.Erdos686EightTwelveFour.block8`, `Contribution.Erdos686EightTwelveFour.center8`, `Contribution.Erdos686EightTwelveFour.poly8` +42 | `5CPFYK…LBrhbS` |
 | 8 | 2026-12-14 | [`15a2eb2d4803`](15a2eb2d48032cb8db044c65df0441151c50bf7ba50ee9aa84b66e6361c04942/) | Exclude multiplier 4 for length sixteen, for all offsets | partial-proof | counterexample | `Contribution.Erdos686FourSixteen.block`, `Contribution.Erdos686FourSixteen.approx`, `Contribution.Erdos686FourSixteen.err`, `Contribution.Erdos686FourSixteen.identity` +11 | `5GVjqK…PT9Zfk` |
+| 9 | 2026-12-15 | [`b1fbabb3e039`](b1fbabb3e03946e1ab338cbdd79e8b2c324c1c2da696e272f464aae3568c19ed/) | Ratio four requires n ≥ 1132 and k³ ≤ 27n, with every even length through 30 excluded | partial-proof | counterexample | `Contribution.Erdos686FourLattice.block`, `Contribution.Erdos686FourLattice.center`, `Contribution.Erdos686FourLattice.block_eq`, `Contribution.Erdos686FourLattice.paired_prod` +184 | `5GVjqK…PT9Zfk` |
