@@ -1,0 +1,37 @@
+{
+  "contribution_id": "1529b90ce95a09e87323ee7c037676752fe3858070832faa10cfafc569d0fb48",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "apache-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size": 11358
+      },
+      {
+        "name": "inverse.lean",
+        "sha256": "00d02d25f2f3568b4eaa4d54c27c0c687cceff71ae2ee8d42562d5f6f51c152c",
+        "size": 49620
+      },
+      {
+        "name": "sources.md",
+        "sha256": "4294d0c471ee3d7e8668e2b0ba5c1a5fb9ba8fe5c53fb6c55426769f479aa1f9",
+        "size": 5361
+      }
+    ],
+    "author": "895afd8c06b90a86a53ed7b89a89ad0676f665b8a357e84edda614e1acab4dee",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5ER6FVojTTLknW3Q9g3ws7L6zV7CSkGrzHQpG2Lptny2kz2z",
+      "hotkey": "5GE1jG6ez8MNm3jyUfwWtBbqJbqAqADbKTLJBMBoZFBNfTye"
+    },
+    "reward_target_id": "fc-target:Erdos323.erdos_323.parts.ii",
+    "schema_version": 1,
+    "target": "erdos-323-parts-ii",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 323(ii) inverse theorem for signed power sums with uniform bounds on moving polynomial sections"
+  },
+  "reward_signature": "322e5939c751989899f672e99524e757c95681a8ae6ca660991c1257bb5ce714b30fc4491a6c15fe9f3c8e02929b47ec2285091c572c7fb9b03f3d018a66f082",
+  "signature": "0ffef794db8ae4b8d9c3ce3399855b7656d9d4f56eac2e2718820efa1ffa54b510bd78d8696469834e5dd3942a47d8b6b6871a5eeba1cc368ad74eb6ce3d280b"
+}
