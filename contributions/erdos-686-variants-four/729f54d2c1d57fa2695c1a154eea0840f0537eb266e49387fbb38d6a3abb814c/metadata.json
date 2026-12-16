@@ -1,0 +1,34 @@
+{
+  "contribution_id": "729f54d2c1d57fa2695c1a154eea0840f0537eb266e49387fbb38d6a3abb814c",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "6bf8838fa839f2bd90f36ee61cda66b38d6fafb9e37aa1f72a4189c88a4c389f",
+        "size": 126258
+      },
+      {
+        "name": "sources.md",
+        "sha256": "b88844682e3b89775d816fb632c7e74303ddb3413bc7cec08bfa9b16ab50162b",
+        "size": 7189
+      }
+    ],
+    "author": "8d74bdba717ffbd9808e049200cdb670c6c953cfbf4e6feefde8e4fcabe870a5",
+    "kind": "partial-proof",
+    "mode": "counterexample",
+    "parents": [
+      "b1fbabb3e03946e1ab338cbdd79e8b2c324c1c2da696e272f464aae3568c19ed"
+    ],
+    "reward": {
+      "coldkey": "5FRhqAyr11YQsChsxKKQcjkYnk5eeN9F64AEDZwm3GJpGFyT",
+      "hotkey": "5GVjqK3jQThn9S6uVWCVryujVtbNFMvGhCwpCCkvn2PT9Zfk"
+    },
+    "reward_target_id": "fc-target:Erdos686.erdos_686.variants.four",
+    "schema_version": 1,
+    "target": "erdos-686-variants-four",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Simultaneous prime-power bounds at all lengths and many distinct cross-block gcds at ratio four"
+  },
+  "reward_signature": "1ab9df39cf9e768d6de63d5757c73ef9615dafb16116e6fdc750ce9dc0cc04360add46ecc3dcf7d813cbea6b6bef5a3d8c4a748c6ac9b4f40bd976002d1cb482",
+  "signature": "d6e96d6eef91e93132143c1371180b5647ebc82bb7a48a4879fa0162d370cf156ad72e96760b405ba43d9671a6cb53257758bbf225bfcfab37ad558f210d2604"
+}
