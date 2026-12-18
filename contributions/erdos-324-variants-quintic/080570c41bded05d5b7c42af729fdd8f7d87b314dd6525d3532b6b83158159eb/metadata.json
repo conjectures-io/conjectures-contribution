@@ -1,0 +1,32 @@
+{
+  "contribution_id": "080570c41bded05d5b7c42af729fdd8f7d87b314dd6525d3532b6b83158159eb",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "5cecf23bee1db13061d544a6b6754e06aa70b417e6576de848a20f3402920eca",
+        "size": 19109
+      },
+      {
+        "name": "sources.md",
+        "sha256": "69b848e84e0340152cc012cd8d07d5acf2c6f9f2b5f8abebb5b930d5da70c08d",
+        "size": 4392
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos324.erdos_324.variants.quintic",
+    "schema_version": 1,
+    "target": "erdos-324-variants-quintic",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 324 quintic: reduced pair sums in a collision must be at least 71 and 41"
+  },
+  "reward_signature": "ec4c5872a7a80f82147eb2f1f9f3ddf8078f0dfd47d84fba04e00489f861a73205e69a329de9d116a5658af44f9bd37e184e863fae85d7ff52dd43bc6b854882",
+  "signature": "02801060673d41419722e3aa60f30182bd2eb4a9eb5042be0d33e9df5b0618b12dddff1c7d19985cf496a3261d8a28bf977db70c0d5099608e1ac0578a538105"
+}
