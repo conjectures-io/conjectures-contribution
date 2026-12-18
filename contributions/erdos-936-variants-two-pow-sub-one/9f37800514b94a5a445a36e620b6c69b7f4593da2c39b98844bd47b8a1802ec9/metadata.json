@@ -1,0 +1,35 @@
+{
+  "contribution_id": "9f37800514b94a5a445a36e620b6c69b7f4593da2c39b98844bd47b8a1802ec9",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "09c3ea2e7191f805bf5a5942c0b99caa6e310e223c65f8dd9dec96d3b1c5ee72",
+        "size": 22364
+      },
+      {
+        "name": "sources.md",
+        "sha256": "9d72e8eb4d5bc7650152a166d6b72523bfcfd6a60c644380c6f01fdebc3817e5",
+        "size": 5523
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [
+      "2e5943bf0de1c0403b9022c314666257479aedd35ff75e8e177edd0a6cca849f",
+      "c03f9833c590b6a8994f9b396b3846dddeeb002096199112c54dab8c667852df"
+    ],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos936.erdos_936.variants.two_pow_sub_one",
+    "schema_version": 1,
+    "target": "erdos-936-variants-two-pow-sub-one",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 936 sub-one: largest-prime descent and a finiteness criterion via geometric progressions"
+  },
+  "reward_signature": "cc8630ca8f60208ef67367a7e5beae84e94103ae851fcaa260d7533321d8f605c3708b2704de0f8a0882db5e0d10113ba523a93ed661be8b9b1712e64e323e83",
+  "signature": "4022bdc5f64542f5677c41d89e795974fa330d93bd2a7f6e70ef639b931908cab57932c175bc589ab3430dac53f79452ad53dc4769af74c327c075290b84af06"
+}
