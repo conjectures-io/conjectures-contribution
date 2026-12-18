@@ -1,0 +1,34 @@
+{
+  "contribution_id": "104a181c7746f808c0c7f1c61b84b66d093390a9101c7318383f2233c9d835f0",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "3161f8b999ed9a9aa38b66176f32cc521abb6d8103555d6f9ea3ddd9faf1748b",
+        "size": 33366
+      },
+      {
+        "name": "sources.md",
+        "sha256": "8bb3d6fe4abde22d5b47a3ad5422ba5b64b7a92fdaf9c115207a7f911e8e21ad",
+        "size": 7273
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [
+      "8b08710200d75e84c26054cc34ad7f155d26ca3c649f5e06290878af8770409b"
+    ],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos1142.erdos_1142",
+    "schema_version": 1,
+    "target": "erdos-1142",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 1142: every new solution lies at least 2^72 above each smaller power of two"
+  },
+  "reward_signature": "5e63187ef3558ba28819085a653e787ffcbbbb09ea7331d94c1649b6301b372bbce5d90cb8729ec2e911f06dbba316fa8aae4074fc020ab2a9164d436aa26d87",
+  "signature": "86b555b4e0f96bd231a76d140c4ee922056c4dadf287ba4bc6ec8f290d2abf0ca36b56a2427ec75ecc616427358348edc268d082c4b74483ec05bccfa275ce07"
+}
