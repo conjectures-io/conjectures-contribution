@@ -1,0 +1,32 @@
+{
+  "contribution_id": "056cd04ff4064b400a2d00179b77a35e2572bc2679f9d3e3900f774ce025a94e",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "ad9be2069ff28964df2eccc7a7067062295191ea01e416ac9befc7133b4df11e",
+        "size": 80168
+      },
+      {
+        "name": "sources.md",
+        "sha256": "545ea3ca2d146e994b0968ad41bdc17ee2d0c4b9999565c068c88a93ed0713d0",
+        "size": 4379
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "counterexample",
+    "parents": [],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos647.erdos_647",
+    "schema_version": 1,
+    "target": "erdos-647",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 647: force 360360 \u2223 n and exclude every candidate from 25 through 10^12"
+  },
+  "reward_signature": "ccde15090ce0a8e91e961fa1fb5ed0ed49c427e3fa48957cfbaa2f3b1bedd94f08c14ae046de024ce56c1a23960da8fb890d59e7845ddd4e1636f096acf1bd80",
+  "signature": "29fb527f8955b56663b5ac92f950f741e04b747b12dcf0566e4c1d708c9aac207ac9160872fbca7d771a3d92143625de34d7e91bf83f018bfc5b691b2f98b404"
+}
