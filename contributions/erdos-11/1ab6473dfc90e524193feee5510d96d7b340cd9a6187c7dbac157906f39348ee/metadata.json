@@ -1,0 +1,34 @@
+{
+  "contribution_id": "1ab6473dfc90e524193feee5510d96d7b340cd9a6187c7dbac157906f39348ee",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "b5ac871623baba9eac5137c9e15e17721422bb92319304b7d98830b8e2b19104",
+        "size": 20801
+      },
+      {
+        "name": "sources.md",
+        "sha256": "7c2323d00d39768bbc3da5437c20423720b42e1c0d7ad27860628bb8af6edc66",
+        "size": 5121
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [
+      "9912bf43713402fa030c83358b48a3fe22041358846f121c30389f4e1775d74a"
+    ],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos11.erdos_11",
+    "schema_version": 1,
+    "target": "erdos-11",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 11: a cofactor residue sieve giving 253 L \u2264 420 M + 3420 for counterexamples"
+  },
+  "reward_signature": "b68e8e186277b45a40618ad8f7d9a5e7fe56102d25e7b09223b6961c5a900d291d7e6af8d3709c70f2a2bf06592ad5ebbea6bce15e9dd7cd837120de5f5fd98b",
+  "signature": "a7ad36cfafba39f6bfcf8321efd447717d2f0130d8bb630234f35bb0f8212ab5662a91a15bc7cf7e5ad87e78e44d8fb14e7230ec635ee2ea2c3ae4800d454203"
+}
