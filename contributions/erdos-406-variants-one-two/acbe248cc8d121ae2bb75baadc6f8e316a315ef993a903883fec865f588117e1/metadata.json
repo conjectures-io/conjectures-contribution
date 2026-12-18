@@ -1,0 +1,34 @@
+{
+  "contribution_id": "acbe248cc8d121ae2bb75baadc6f8e316a315ef993a903883fec865f588117e1",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "993d34bc2a002279d4181748986e20338f84a48b50d2064f4fdf60f6b064ac74",
+        "size": 16894
+      },
+      {
+        "name": "sources.md",
+        "sha256": "ccebfbd0f6e0a3da9ae7b4e0bad912972384b517a670a68d5d0b87f4685f7055",
+        "size": 4918
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [
+      "55f755c7637d39f7508b20f872dd0c3ff56ff412161e42b7e4a95ac4287b5fcd"
+    ],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos406.erdos_406.variants.one_two",
+    "schema_version": 1,
+    "target": "erdos-406-variants-one-two",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 406 one-two: forced ternary transitions, isolated exponents and exact sieve counts at every depth"
+  },
+  "reward_signature": "3c3a7bd119023b7341759132ace38d55d71623b2e73796b588e082fe1dc9d002bf0c0648e44f72d3b637daf8b61c60a4023db95e860c9cf1c6c975f314b0ce8b",
+  "signature": "7f4fbe247886296e2c89014c92fbef5abfeb8570e19fd60dfb16ab73b4377d661c731484fb2cf1421a2de1bde2e833ab36000250a0d8e096d01242528227700d"
+}
