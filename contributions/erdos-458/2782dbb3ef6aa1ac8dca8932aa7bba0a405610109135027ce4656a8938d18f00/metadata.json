@@ -1,0 +1,34 @@
+{
+  "contribution_id": "2782dbb3ef6aa1ac8dca8932aa7bba0a405610109135027ce4656a8938d18f00",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "e531dfcbaf519d455a3c764a871347f03a63dfc1e212f9cd03fa5b18c2cc4127",
+        "size": 203925
+      },
+      {
+        "name": "sources.md",
+        "sha256": "9da8c58b8b19524fe34710ba11b5aba180dd11ba2ddb6275ead82d9c6c5ae4e2",
+        "size": 5059
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [
+      "befb9f9cb325e97a76dc076f1b9eb51f955e381c375e3ddeefd7a538bc2a9013"
+    ],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos458.erdos_458",
+    "schema_version": 1,
+    "target": "erdos-458",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 458: mixed prime powers and a Lean certificate for short gaps through 10\u00b2\u2070"
+  },
+  "reward_signature": "a85fb91d77134d12e02649ff2d0252093e65ee2980ac8481f09031833c630e24dd46e4190d16364a42a8e7ba5b25052ae4267bb765574a9bddde0c93d539ba83",
+  "signature": "737ee6601392957904598d3e3d3b650b7f95b6bcd5e54e4f43b39958cb2b535a8a5787e33c8a6092e361e7aee1b4195591ca029e6f9ec90a211d500cbcdd2908"
+}
