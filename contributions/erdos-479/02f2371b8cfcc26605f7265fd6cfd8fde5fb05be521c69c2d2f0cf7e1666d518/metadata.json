@@ -1,0 +1,32 @@
+{
+  "contribution_id": "02f2371b8cfcc26605f7265fd6cfd8fde5fb05be521c69c2d2f0cf7e1666d518",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "b17607fb930d5d755e79e0de30d0814d65c3da57c2819e66e33087282e0fad4a",
+        "size": 19466
+      },
+      {
+        "name": "sources.md",
+        "sha256": "1864566e40288737ef640e8b78202c0e5c01249405afba06f8e62c341d37c558",
+        "size": 5066
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos479.erdos_479",
+    "schema_version": 1,
+    "target": "erdos-479",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 479: an exact prime-power test and a reduction to two unbounded prime factors"
+  },
+  "reward_signature": "7ee2b053b5c6357912b782ac2b16191656078746aa0d06ab7087e88821192d68baa7a8bfd3f35d163ce3af1b681756510aff4697a686f0d0422ac1b6c908fa84",
+  "signature": "90f94d61e0aac26698098c824152eeef98003bcf2118fb574f3962c652c4b84b2049ae152b0abc164cf6f700477757b665cbd27dd9e0df1c6700803a4d919008"
+}
