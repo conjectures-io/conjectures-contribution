@@ -1,0 +1,32 @@
+{
+  "contribution_id": "01c2f235cf0a7a1d88e2b3e076fceb0eb4ec9ff64397486d94c13f3fd7b11488",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "2c0545dc13baa9d8137975d39f23cf039d65595f5598d67e0d91836367e21fa4",
+        "size": 27582
+      },
+      {
+        "name": "sources.md",
+        "sha256": "4867aca233fa0c9cfb8e6002a9a6996c92bb2d3dfd6513d44c773dc0351f7b1e",
+        "size": 4604
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:PollocksConjecture.pollock_tetrahedral",
+    "schema_version": 1,
+    "target": "wikipedia-pollocksconjecture-pollock-tetrahedral",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Pollock\u2019s tetrahedral conjecture: two terms cover every modulus, with regular lifts and power families"
+  },
+  "reward_signature": "f4f76402f134d3369a56c2eb4fa2a4e858f23ae451d82b401f28a33747dfcf32e632d984600113f7a6e10967b1b27cc201cf32d9eac103a087137daf4a51cc8e",
+  "signature": "fa5ca3c24a0b41b8507f76c126f7c605e90e4598f0bce8182152c79da6d9a1d2c69c4c533540d256e9d2b8ac007aa0a898d1b72b67c02820a16204f5245f7f0c"
+}
