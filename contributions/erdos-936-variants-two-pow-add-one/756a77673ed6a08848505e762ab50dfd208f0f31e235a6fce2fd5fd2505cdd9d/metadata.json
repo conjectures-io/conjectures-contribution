@@ -1,0 +1,34 @@
+{
+  "contribution_id": "756a77673ed6a08848505e762ab50dfd208f0f31e235a6fce2fd5fd2505cdd9d",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "d67550df62ed45639f8afe20df9b271a34d8d940422ebe5582181647ee817522",
+        "size": 168575
+      },
+      {
+        "name": "sources.md",
+        "sha256": "d9a804222253fec4bfbb3028833d3917072fa10066569367d9affd661ecc41f5",
+        "size": 5621
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [
+      "45d3bef7758b641dc62d31ebcbe26d4c14ed0736363d407bed1efc1d90f7bd46"
+    ],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos936.erdos_936.variants.two_pow_add_one",
+    "schema_version": 1,
+    "target": "erdos-936-variants-two-pow-add-one",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 936 plus one: forced prime chains, a finiteness criterion and even exponents below 2\u00b2\u2070"
+  },
+  "reward_signature": "fc1dad2fa2b7e578e1c97808682638adf4945f1e248054496a3b84443f776a2608eb3e5a5c55235d847fe8af2b34550869ab2e56738dcc9128695e48672d9381",
+  "signature": "65d90da3a16e87aa70464a0f17b3082b39a786e3e5414bd83d1f045dbf5e363811665ef84fc5417d9aed55275717da3b14c88ba9015dbdae69f66cc94c354400"
+}
