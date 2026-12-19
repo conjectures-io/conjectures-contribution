@@ -1,0 +1,34 @@
+{
+  "contribution_id": "47feb785b917647359e9bcc81c11abc535b7a35756fa8f0c6ecbfb7739911472",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "57cdb672d69049cb9def7aec7d0390d5d5d3e01645a9340c623f766ca600fcea",
+        "size": 41670
+      },
+      {
+        "name": "sources.md",
+        "sha256": "3b24402868c5bd63e47d11406180ba3a6f806b9426c4d48c8ecd012a2c665b18",
+        "size": 7098
+      }
+    ],
+    "author": "8111034e4fb469a8199ee9b33f1689639bd0766efb7bf6e1bda246a530a4e81a",
+    "kind": "lemma",
+    "mode": "either",
+    "parents": [
+      "0401fbb1bb896a856475a701e8bfdbe492e0ae430532d29bc00788bff509ee5f"
+    ],
+    "reward": {
+      "coldkey": "5CUmWCNWqqJGWvkV3mRQb52YFWEQscvmsiXePwD7qkH6vrSJ",
+      "hotkey": "5GerCWPj6T6qSdrxGiByZj4miuD8CkRRH8fpVNyvP4pMpb9c"
+    },
+    "reward_target_id": "fc-target:Erdos982.erdos_982",
+    "schema_version": 1,
+    "target": "erdos-982",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 982: reduction to the two-apex count B\u2082 via exact NPPZ Lemma 2, surplus ledger and hub exclusion"
+  },
+  "reward_signature": "b6c1e160d0ed404d52834754828f6ef373fa3d563761e41f9a3ff2ff5e85eb2ff79752d8da332d8c366cfb6705bca5432bdafbd03c44d1aad9b6002c5c999a8c",
+  "signature": "cb4b26c16c01312f0dd2ea642ed44c320360c49a0baff999c0dc43d1061f1408301d629a721d7d54c6d20529a5077f1ce6756940a2a1b245b3fb51319764290a"
+}
