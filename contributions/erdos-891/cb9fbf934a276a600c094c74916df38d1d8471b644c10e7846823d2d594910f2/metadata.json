@@ -1,0 +1,32 @@
+{
+  "contribution_id": "cb9fbf934a276a600c094c74916df38d1d8471b644c10e7846823d2d594910f2",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "2854f16fe79fd8fbf855656f11cd29497da7f37cd60a856168af520f89593439",
+        "size": 784638
+      },
+      {
+        "name": "sources.md",
+        "sha256": "beefb9cffaf34fba4d8e16e7ca9b6367a7703b7fb4619aa5e77d96d68b6690ad",
+        "size": 5530
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos891.erdos_891",
+    "schema_version": 1,
+    "target": "erdos-891",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 891: a general bound on bad starts and Lean certificates through 10\u2074\u00b2 and 10\u00b3\u2070"
+  },
+  "reward_signature": "cad29669f72a34e6a252d5b39e476b6aad84b0b1fe53ebe0b6fdaf2cf318d872c82161f67c64ad645a394de1bcc12ca05549584477e087ba4aed907d32f1c18b",
+  "signature": "68ee562fe1f5363be8915c449ad6ee4367e50231adf3a9460416b032de7afdee3b30925ff63740fc0c7b5944873395428385285b3754608bfe4c12900a576106"
+}
