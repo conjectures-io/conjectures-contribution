@@ -1,0 +1,32 @@
+{
+  "contribution_id": "473ae05b67374bce2cb8243340f542695a06b0142f302df9fb15b634824e4339",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "8758d2ba87d6e228a6bfc5fc0cf66a2b88309121056f226e305554d038aa001e",
+        "size": 17528
+      },
+      {
+        "name": "sources.md",
+        "sha256": "a09b1584eb47bf9205886eff6c9e5e39f8a0d9f765c44a4e62cd65df6217be20",
+        "size": 1884
+      }
+    ],
+    "author": "e680e351ed4019d980f10c4e7b9edec27e3e819d2fceb3ea2d59368531953783",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CaDtDd1MeLnpJz7aSqGBiwtkWAJM9Gj4SSvjZATewxXqkGR",
+      "hotkey": "5DfQSkepv2mdQfH8GSB3yn715QeWogUUNpKkFrnvf3aJxK2K"
+    },
+    "reward_target_id": "fc-target:Erdos23.erdos_23",
+    "schema_version": 1,
+    "target": "erdos-23",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Recursion a(n) <= a(n-1) + n/5 assembled: triangle-free on N vertices, bipartite after N(N+1)/10 deletions"
+  },
+  "reward_signature": "708abbdb847c0fe430494c87dd17562a52d2611f5eefc4a673f942223c58481d14567e4487fa73d1be36a26f834102223a9bd8ebfaba982f040f8f0418c2c482",
+  "signature": "8f0044270298abfc757bb235b313db1cef583ec83ecdf81cd0d4a3bea0c0ddfd738ec4867460d2c930180bdc1ee35ebbed5f545dc749e3c100f53f77a1b09c05"
+}
