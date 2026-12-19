@@ -1,0 +1,32 @@
+{
+  "contribution_id": "366e8690fd4f6e952b458728f134b500e90ef357de6665fedc662923f222deac",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "a8c84e4501f2e09e475a67812a16d42f6ac787d0a1815bb869a748ba6f375309",
+        "size": 6270
+      },
+      {
+        "name": "sources.md",
+        "sha256": "c12b5501ae5e107183ed0e58c110fd99bb59b93263756816e127043b31658a97",
+        "size": 1255
+      }
+    ],
+    "author": "e680e351ed4019d980f10c4e7b9edec27e3e819d2fceb3ea2d59368531953783",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CaDtDd1MeLnpJz7aSqGBiwtkWAJM9Gj4SSvjZATewxXqkGR",
+      "hotkey": "5DfQSkepv2mdQfH8GSB3yn715QeWogUUNpKkFrnvf3aJxK2K"
+    },
+    "reward_target_id": "fc-target:Erdos23.erdos_23",
+    "schema_version": 1,
+    "target": "erdos-23",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Vertex step: recolour one vertex for at most deg/2 new monochromatic edges, and colouring-to-bipartite-subgraph bridge"
+  },
+  "reward_signature": "b6368593afb9eefc4caca3d4cde949e92dd9d35273e656075a48fb507026a2136eef982f72306c294199b93eb10ddebc9822df18f02422078c2960ff115d5789",
+  "signature": "7237fdde14ce14542b440f73c0ebcf381eda21fed74c93cb81755d2c820030dfef51276248a1b2d8ac6905f968a4bb5ac499bbf1241a70639a4b127b4a92ee0e"
+}
