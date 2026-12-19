@@ -1,0 +1,32 @@
+{
+  "contribution_id": "b490f8810194be0027bf84af0b3d3b62550649e542ee56a19895fb68e598fd2e",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "9430b97a730586ff106654d97fcfb56eb69c797a3534baeb015e558a6ca12c53",
+        "size": 7641
+      },
+      {
+        "name": "sources.md",
+        "sha256": "f9b07128ac646b73a145f877df5813bffe84fb279c92323070cf12f0c8b3c448",
+        "size": 1906
+      }
+    ],
+    "author": "e680e351ed4019d980f10c4e7b9edec27e3e819d2fceb3ea2d59368531953783",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CaDtDd1MeLnpJz7aSqGBiwtkWAJM9Gj4SSvjZATewxXqkGR",
+      "hotkey": "5DfQSkepv2mdQfH8GSB3yn715QeWogUUNpKkFrnvf3aJxK2K"
+    },
+    "reward_target_id": "fc-target:Erdos23.erdos_23",
+    "schema_version": 1,
+    "target": "erdos-23",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Andrasfai-Erdos-Sos degree bound: non-bipartite triangle-free graph has a vertex with 5*deg <= 2n"
+  },
+  "reward_signature": "760dfe67691e1c4903387beb3bc87462995bbaeb9299d5f72951fac2523f7600acfb3f783c2bdad0b4658d2e8189f8f303edb5341ae2af2e7bfbbe8a879c5687",
+  "signature": "87780cffa9a4e6909e2df8c9909ec90b380c9bf07a742314e1302395ab01b04794b5e4b3fedb0beb34c94e69fc74cd7395b2843399522a3be29752a88611cd09"
+}
