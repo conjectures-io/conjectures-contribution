@@ -1,0 +1,34 @@
+{
+  "contribution_id": "056cffb466964dfbb7c9d625f2063e4ac7cf175566d141a5c39db4f317fbacf0",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "47af4e62f94ba47cdddd6c82d7f1413c31740ba5f9cf710f61e093992f15f82f",
+        "size": 20507
+      },
+      {
+        "name": "sources.md",
+        "sha256": "6ea495a542b07babf5fcc8b9e1a8d1e00d4dcbb9fffd78f8477f5fcc325fec6a",
+        "size": 5776
+      }
+    ],
+    "author": "8111034e4fb469a8199ee9b33f1689639bd0766efb7bf6e1bda246a530a4e81a",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [
+      "0401fbb1bb896a856475a701e8bfdbe492e0ae430532d29bc00788bff509ee5f"
+    ],
+    "reward": {
+      "coldkey": "5CUmWCNWqqJGWvkV3mRQb52YFWEQscvmsiXePwD7qkH6vrSJ",
+      "hotkey": "5GerCWPj6T6qSdrxGiByZj4miuD8CkRRH8fpVNyvP4pMpb9c"
+    },
+    "reward_target_id": "fc-target:Erdos982.erdos_982",
+    "schema_version": 1,
+    "target": "erdos-982",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 982: polygons in a thin annulus around the circle satisfy the bound at every vertex"
+  },
+  "reward_signature": "8ed643eb6430f3aa2ca8df4ad67e23b4bd94b6148a6b12c7b7c6045f77ce6441d6f36128884007c4c59421cd780829cbee097dcaaa93702f2ae157c6902cd181",
+  "signature": "d59fe0770970049fbe54c13517b74c5f23125806a24400dd360f61fd08916c98b01dd2df72cc8357b625aeaff50b93027c768446d81d6d01870e94e1876cd80b"
+}
