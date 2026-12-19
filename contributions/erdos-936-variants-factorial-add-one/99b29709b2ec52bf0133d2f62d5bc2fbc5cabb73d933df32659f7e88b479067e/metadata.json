@@ -1,0 +1,32 @@
+{
+  "contribution_id": "99b29709b2ec52bf0133d2f62d5bc2fbc5cabb73d933df32659f7e88b479067e",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "01ebcbf84130e2516176ba78efdc168ba6f85230523fe6866c318cd1fcaffebb",
+        "size": 15549
+      },
+      {
+        "name": "sources.md",
+        "sha256": "07fa98dbe0dcc83ba611986393c45e7cfb338922a6970c0a3b142473dacbfe52",
+        "size": 4397
+      }
+    ],
+    "author": "90d4faf93071db08e4fbeae58d568db66bcb30db3d6d50cc031b161fe8f7e56f",
+    "kind": "partial-proof",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5D4xYwK5rHAYRBa8K57mvEFNBV5h6nRW1u2ixrmmjyivRjV8",
+      "hotkey": "5F9wgcXdBxG5zcZZKBYLLBgAJd9Vu3yDX37TfscYZy9MFYsT"
+    },
+    "reward_target_id": "fc-target:Erdos936.erdos_936.variants.factorial_add_one",
+    "schema_version": 1,
+    "target": "erdos-936-variants-factorial-add-one",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 936, n! + 1: a 4/3 exception from n \u2265 114 and a conditional large simple prime theorem"
+  },
+  "reward_signature": "d6bc38ee2de549977b31db3abaec2c45870f907e465259333796419240bf8e2421b0c15907a465c35242bb1b21ed3f5556fa4777a85e08bdd9e205f1e740678c",
+  "signature": "b7d4b809c18bb40ee980641bacf2c339686649030db938f2c477113782bb53df8e129f9d78946ae08bb20a5497e9400f5dc1336209f723d7a236b9935fb18c0e"
+}
