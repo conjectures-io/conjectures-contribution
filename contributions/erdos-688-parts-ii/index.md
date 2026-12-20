@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > In particular, is it true that $\epsilon_n = o(1)$?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`18d05d8969d4`](18d05d8969d4ae5d7a6719502d3a004f37dbb8ccf6b66b3534e285a54f08cfcb/) | Untitled contribution | idea | formalized | `Erdos688.Erdos688Prop`, `Erdos688.epsilonFunction`, `Erdos688.erdos688Prop_anti`, `Erdos688.erdos688Prop_lt_one` +22 | `5EsUJR…nnMeZV` |

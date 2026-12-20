@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Let G be a graph with n vertices such that every induced subgraph on ≥ $n/2$ vertices has more than $n^2/50$ edges. Must G contain a triangle?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`a54493fd4ba0`](a54493fd4ba0bdd8e9eea42d35021ba777f3f6d682acadad9012c2d6e5cce214/) | Sparse halves via common-neighbor bounds: a 3% threshold and an exact integer test | partial-proof | formalized | `Contribution.SparseHalf.inducedCount`, `Contribution.SparseHalf.sum_erase_count`, `Contribution.SparseHalf.thin_count`, `Contribution.SparseHalf.half_average` +19 | `5GE1jG…BNfTye` |

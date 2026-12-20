@@ -1,0 +1,32 @@
+{
+  "contribution_id": "8a41cb3a9f906dd1edae105340dc82c75cc7b419d33b40266a6d0ff643c1ce68",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "600e80035bc669734324aac20649589971734f925d9437ae3f5698c06d80c2c2",
+        "size": 8678
+      },
+      {
+        "name": "sources.md",
+        "sha256": "baee74c1f650ac062ab1d5486cd7759879f626c20cd87e64357737838091122c",
+        "size": 3040
+      }
+    ],
+    "author": "5246ea79c39c8b090aeb9236a084517810f65c872d841a41e37a0f8e3be58546",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CMcGkjhsfp4SyLANfZK3Khoj6vmhAsVf7RUQsbbDYVuqZUG",
+      "hotkey": "5D5F3AUbf3nDt8gnAP9oyxNc1yZ6MFFN7t8TuDPJUquZnR4K"
+    },
+    "reward_target_id": "fc-target:Erdos287.erdos_287",
+    "schema_version": 1,
+    "target": "erdos-287",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Large-prime exclusions and a harmonic tail criterion that forces a gap of three"
+  },
+  "reward_signature": "3e0e239fee3546ab2e97d5bf4cdac655298f9324c0087cc22e6279cb593dd1723e3b081b94758fea07be734eac4254919bdc335874b117b86c89ee2b84dcb086",
+  "signature": "3daa4c309a097dc177bdc105ef76cca791c306b00e7401f08049240318c4e7c12ded122827e503f986621e5bc078779c7e0a2418304dcde3f9e1ba796549a005"
+}

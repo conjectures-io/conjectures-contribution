@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Let $k ≥ 2$. Does there exist a prime $p$ and consecutive intervals $I_0,\dots,I_k$ such that $\prod\limits_{n{\in}I_i}n \equiv 1 \mod n$ for all $1 \le i \le k$?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`045c1addf232`](045c1addf232546da1f40039e31858250d3580b5f9dc560bf5b266f3419469ce/) | Untitled contribution | partial-proof | either | `Contribution.Erdos1056K9To12.AllModProdEqualsOne`, `Contribution.Erdos1056K9To12.prodBlock16`, `Contribution.Erdos1056K9To12.prodSmall`, `Contribution.Erdos1056K9To12.prodBlocks` +13 | `5EsUJR…nnMeZV` |

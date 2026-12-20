@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Let $t>1$ be a rational number. Is $\sum_{n=1}^\infty\frac{1}{t^n-1}=\sum_{n=1}^\infty \frac{\tau(n)}{t^n}$ irrational, where $\tau(n)$ counts the divisors of $n$? A conjecture of Chowla.
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`67a2c0f4c3a7`](67a2c0f4c3a753caf7fb142a8aa446bdf7c89de94695071a33cc52900bc3afd6/) | Exact reduced denominator of the Van Assche Padé coefficient at rational bases | lemma | formalized | `Contribution.Erdos1049Pade.qbin`, `Contribution.Erdos1049Pade.qbin_zero_right`, `Contribution.Erdos1049Pade.qbin_zero_succ`, `Contribution.Erdos1049Pade.qbin_succ_succ` +28 | `5HK8D6…ig4992` |

@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Is there an absolute constant $K$ such that, for every $C > 0$, if $n$ is sufficiently large then $n$ has at most $K$ divisors in $(n^{\frac{1}{2}}, n^{\frac{1}{2}} + C n^{\frac{1}{4}})$.
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`e3c9c3c316d0`](e3c9c3c316d03b67fa044aa08be16053484bb867c7718603647c56ec353867ef/) | Untitled contribution | partial-proof | either | `Contribution.Erdos887.polyN`, `Contribution.Erdos887.polyD1`, `Contribution.Erdos887.polyD2`, `Contribution.Erdos887.polyD3` +12 | `5EsUJR…nnMeZV` |

@@ -1,0 +1,36 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "erdos770_h_bounds.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "db097b482342d1f398a2e18a18dea3d0aa23c5a084eae98bae840e33f9374f6e",
+      "declarations": [
+        "Contribution.Erdos770.h",
+        "Contribution.Erdos770.dvd_pow_sub_one_iff_zmod",
+        "Contribution.Erdos770.no_prime_dvd_of_all_roots",
+        "Contribution.Erdos770.not_dvd_self_pow_sub_one",
+        "Contribution.Erdos770.gcd_Icc_add_one_eq_one",
+        "Contribution.Erdos770.h_eq_add_one",
+        "Contribution.Erdos770.erdos_770_odd_h_unbounded"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "db097b482342d1f398a2e18a18dea3d0aa23c5a084eae98bae840e33f9374f6e/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-parts-i-9fb488ff0b1a4fbadcfeba161c25089e-problem",
+  "reward_target_id": "fc-target:Erdos770.erdos_770.parts.i",
+  "schema_version": 2,
+  "target": "erdos-770-parts-i"
+}

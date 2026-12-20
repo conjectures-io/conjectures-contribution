@@ -1,0 +1,34 @@
+{
+  "contribution_id": "5c6b4875ba251333a28ae96770bb4a277e8024556f8aee03037ceaa0304c6d9a",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "3265c3eae7a343f9501443a912d4c6bacb680b6f86026e61533664721427a74e",
+        "size": 74247
+      },
+      {
+        "name": "sources.md",
+        "sha256": "e8f032ac2a7996fa3d64fd90cdd33983486e167f3322152aea3834e64c5bb385",
+        "size": 12873
+      }
+    ],
+    "author": "8d74bdba717ffbd9808e049200cdb670c6c953cfbf4e6feefde8e4fcabe870a5",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [
+      "15bdabd005eb19067ec010a83f53e8bb4be166b15cd9fa5020d63d31796dde96"
+    ],
+    "reward": {
+      "coldkey": "5FRhqAyr11YQsChsxKKQcjkYnk5eeN9F64AEDZwm3GJpGFyT",
+      "hotkey": "5GVjqK3jQThn9S6uVWCVryujVtbNFMvGhCwpCCkvn2PT9Zfk"
+    },
+    "reward_target_id": "fc-target:Erdos366.erdos_366",
+    "schema_version": 1,
+    "target": "erdos-366",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Prime growth and a stopping rule for Pell chains, with a 2.1-billion-digit reduction on cores 14 and 7505"
+  },
+  "reward_signature": "9830925a4cacd795356a23975414f66bc488bcda82db5190bfd7171871ec610bd8cc0cfa87b2ecdc33e7017af73936ba87d515af27438d63148c61e5ab9bff8a",
+  "signature": "fbe8054e1e93cd0590254f112277aa488123523cc58201d17d2a221257129a3f806d89fe398892a19580eee50ac91ee2ef1a8aedeb4a3865f81a091b5023dd04"
+}

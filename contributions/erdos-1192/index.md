@@ -8,6 +8,9 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Does there exist, for all $r\geq 2$, a basis $A$ of order $r$ (so that $f_r(n)>0$ for all large $n$) such that $$\sum_{n\leq x}f_r(n)^2 \ll x$$ for all $x$?
 
-## Contributions (0)
+## Contributions (2)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`da0f753c24cd`](da0f753c24cd3050928a0f61f595be5afc0a841ddcdcc5b2c66a3f57c95da24e/) | Weak quadratic tails and bounded subquadratic moments for additive bases of every order | partial-proof | formalized | `Contribution.Erdos1192.IsRestrictedBasis`, `Contribution.Erdos1192.momentMap_bijective`, `Contribution.Erdos1192.momentMap_injective_of_le`, `Contribution.Erdos1192.momentMap_surjective_add` +86 | `5GVjqK…PT9Zfk` |
+| 2 | 2026-12-15 | [`bb1ce701f8d5`](bb1ce701f8d592aeb63782c4b5ca283d9cd238211842b8e8ce4c76ac9494ae5e/) | Linear square mean and high coverage in every logarithmic progression, with a bound on cyclic lifts | partial-proof | formalized | `Contribution.Erdos1192Blocks.energy`, `Contribution.Erdos1192Blocks.holes`, `Contribution.Erdos1192Blocks.Endpoint`, `Contribution.Erdos1192Blocks.NearBlocks` +159 | `5GVjqK…PT9Zfk` |

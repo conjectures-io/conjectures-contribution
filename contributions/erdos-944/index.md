@@ -8,6 +8,9 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Let $k \ge 4$ and $r\ge 1$. Must there exist a graph $G$ with chromatic number $k$ such that every vertex is critical, yet every critical set of edges has size $>r$?
 
-## Contributions (0)
+## Contributions (2)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`23076d01187c`](23076d01187cec89a92bece4065df6cccbfa6ab753f6891d7082a78aa49514b5/) | Untitled contribution | partial-proof | either | `Contribution.Erdos944DiracK5R1.sub17`, `Contribution.Erdos944DiracK5R1.sub17_self`, `Contribution.Erdos944DiracK5R1.sub17_eq_zero_iff`, `Contribution.Erdos944DiracK5R1.sub17_injective` +60 | `5EsUJR…nnMeZV` |
+| 2 | 2026-12-14 | [`23cfa5dbf665`](23cfa5dbf665b6072613375f45241363688997df26f6a89eb73f41d262db927d/) | Untitled contribution | partial-proof | either | `Contribution.Erdos944DiracK4R1.pow4`, `Contribution.Erdos944DiracK4R1.grpMulNat`, `Contribution.Erdos944DiracK4R1.grpInvNat`, `Contribution.Erdos944DiracK4R1.grpMulNat_lt` +66 | `5EsUJR…nnMeZV` |

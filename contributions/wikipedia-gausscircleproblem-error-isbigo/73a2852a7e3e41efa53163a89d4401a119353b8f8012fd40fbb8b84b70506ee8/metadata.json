@@ -1,0 +1,32 @@
+{
+  "contribution_id": "73a2852a7e3e41efa53163a89d4401a119353b8f8012fd40fbb8b84b70506ee8",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "gauss_circle.lean",
+        "sha256": "195ba04ae3116787e22c97e3de103f6796cf35a17c3b0d15b589b21b849560ee",
+        "size": 76615
+      },
+      {
+        "name": "sources.md",
+        "sha256": "88d9ecfc61821b1fd12b166bec983076946c2c5d4f5baafe4fa941336da0db25",
+        "size": 2647
+      }
+    ],
+    "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [],
+    "reward": {
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV"
+    },
+    "reward_target_id": "fc-target:GaussCircleProblem.error_isBigO",
+    "schema_version": 1,
+    "target": "wikipedia-gausscircleproblem-error-isbigo",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Untitled contribution"
+  },
+  "reward_signature": "9299e1800beb23382116a9ebd128c9f8c2b3b31dacff8a561798048602d04c610e3f0742d9524a47beefb9a364ec7117c6c4f80ad00c9452107566390d198182",
+  "signature": "23e59a3098e4446033c0afbf7d17c72b2beed28d6f9309373870b411d908f6efa74f593a67d5e68ba7f4622a2e9c2166d6eb45f5ee39a850013663ad4bd8f806"
+}

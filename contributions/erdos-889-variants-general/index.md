@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Let $v_l(n) = \max_{k\geq l} v(n,k)$. For every fixed $l$, $v_l(n) \to \infty$ as $n \to \infty$ [ErSe67] Erdős, P. and Selfridge, J. L., Some problems on the prime factors of consecutive integers. Illinois J. Math. (1967), 428--430.
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`9ce2e9944f0a`](9ce2e9944f0ab80ded313dded052c7e607b64cf9036a129b6c2be888b1d0a066/) | Untitled contribution | partial-proof | either | `Contribution.Erdos889.v`, `Contribution.Erdos889.v₀`, `Contribution.Erdos889.one_lt_v0_of_two_le_v`, `Contribution.Erdos889.two_le_v_of_two_primes` +10 | `5EsUJR…nnMeZV` |

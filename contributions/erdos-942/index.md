@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Is there some constant $c > 0$ such that $h(n) < (\log n)^{c + o(1)}$ and, for infinitely many $n$, $h(n) > (\log n)^{c - o(1)}$.
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`6e4a6630016c`](6e4a6630016c8afdf957de5d629b183ffc7a5141155b439c13775951028a247c/) | Untitled contribution | partial-proof | either | `Contribution.Erdos942.Full`, `Contribution.Erdos942.Powerful`, `Contribution.Erdos942.Powerful.decide`, `Contribution.Erdos942.erdos_942_h` +5 | `5EsUJR…nnMeZV` |

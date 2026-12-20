@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Let $\epsilon>0$. Is it true that, for all large $n$, the number of divisors of $n$ in $(n^{1/2},n^{1/2}+n^{1/2-\epsilon})$ is $O_\epsilon(1)$? Erdős attributes this conjecture to Ruzsa.
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`d57921dcc828`](d57921dcc8282117c5f90c0bcd82ea594399a0257d095f2200474e4ee37f916e/) | Untitled contribution | partial-proof | either | `Contribution.Erdos886.Erdos886Divisors`, `Contribution.Erdos886.rpow_half_mul_self`, `Contribution.Erdos886.rpow_quarter_sq`, `Contribution.Erdos886.lt_rpow_of_pow_lt` +18 | `5EsUJR…nnMeZV` |

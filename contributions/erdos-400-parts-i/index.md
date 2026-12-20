@@ -8,6 +8,8 @@ Task bundles: [`counterexample`](https://github.com/conjectures-io/conjectures-t
 
 > Can one show that $\sum_{n\leq x}g_k(n) \sim c_k x\log x$ for some constant $c_k$?
 
-## Contributions (0)
+## Contributions (1)
 
-None yet. See [`guidelines.md`](../../guidelines.md) for how to add one.
+| # | Added | Contribution | Title | Kind | Mode | Declarations | Hotkey |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-14 | [`394433e1d164`](394433e1d164d0349d02d375ac3f11ae8229d76af7654e9d578236522e53f28a/) | Constructive lower bound for factorial excess with a linear error in the summatory estimate | lemma | formalized | `Contribution.Erdos400Sharp.g`, `Contribution.Erdos400Sharp.bounded`, `Contribution.Erdos400Sharp.windowCost`, `Contribution.Erdos400Sharp.val_div` +58 | `5D5F3A…uZnR4K` |

@@ -1,0 +1,45 @@
+{
+  "contribution_count": 1,
+  "contributions": [
+    {
+      "added": "2026-12-14",
+      "artifacts": [
+        "rosenfeld_infinite.lean",
+        "sources.md"
+      ],
+      "author": "394b26749c64ef8dae2b2cf808b3d9b3766bb2034a8652443414c9b482b5ed7f",
+      "coldkey": "5FgXRDfhm3GsxaGzhc5AiPtFkKMbYTuF5CyiLaTABzpvDwBY",
+      "contribution_id": "e3c9c3c316d03b67fa044aa08be16053484bb867c7718603647c56ec353867ef",
+      "declarations": [
+        "Contribution.Erdos887.polyN",
+        "Contribution.Erdos887.polyD1",
+        "Contribution.Erdos887.polyD2",
+        "Contribution.Erdos887.polyD3",
+        "Contribution.Erdos887.polyD4",
+        "Contribution.Erdos887.polyE1",
+        "Contribution.Erdos887.polyN_strictMono",
+        "Contribution.Erdos887.lt_rpow_of_pow_lt",
+        "Contribution.Erdos887.polyD_dvd_polyN",
+        "Contribution.Erdos887.polyD_chain_lt",
+        "Contribution.Erdos887.polyN_lt_polyD1_sq",
+        "Contribution.Erdos887.base_sq_lt_polyN",
+        "Contribution.Erdos887.t_pow_8_lt_polyN",
+        "Contribution.Erdos887.polyD4_lt_B_add_16_sq",
+        "Contribution.Erdos887.polyN_card_ge_four",
+        "Contribution.Erdos887.erdos_887_rosenfeld_infinite"
+      ],
+      "hotkey": "5EsUJRzSC1hVoXWTdvVruNGaLaswzmGbXAJZaBDzzmnnMeZV",
+      "kind": "partial-proof",
+      "mode": "either",
+      "parents": [],
+      "path": "e3c9c3c316d03b67fa044aa08be16053484bb867c7718603647c56ec353867ef/",
+      "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+      "title": "Untitled contribution"
+    }
+  ],
+  "open": true,
+  "problem_id": "fc-6a786f99-parts-ii-86ce89f0003d2102c7395dfe0a776be7-problem",
+  "reward_target_id": "fc-target:Erdos887.erdos_887.parts.ii",
+  "schema_version": 2,
+  "target": "erdos-887-parts-ii"
+}
