@@ -1,0 +1,32 @@
+{
+  "contribution_id": "f273c4b5ed8285e675feda53eaec3f9049dd7fb719b068d9ef0ee63bdffcaaac",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "25e2effa34a30fae311d72001bd3e79e25b885c0635642519825f08cbff2991f",
+        "size": 53439
+      },
+      {
+        "name": "sources.md",
+        "sha256": "fa552fda95d37b0b77149576b94d82e975f3a5854751d69dec085fd03b5eedf4",
+        "size": 6943
+      }
+    ],
+    "author": "8111034e4fb469a8199ee9b33f1689639bd0766efb7bf6e1bda246a530a4e81a",
+    "kind": "partial-proof",
+    "mode": "either",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CUmWCNWqqJGWvkV3mRQb52YFWEQscvmsiXePwD7qkH6vrSJ",
+      "hotkey": "5GerCWPj6T6qSdrxGiByZj4miuD8CkRRH8fpVNyvP4pMpb9c"
+    },
+    "reward_target_id": "fc-target:Erdos699.erdos_699",
+    "schema_version": 1,
+    "target": "erdos-699",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Erd\u0151s 699: every counterexample has n \u2264 j\u00b2, with an i = 3 bound and an i \u2265 4 reduction"
+  },
+  "reward_signature": "9a9de49a46790f06a90231136182de767756884cf9fd330ad97f12eb150b30179a7f8d69f54cabffa082f44550d1f7b0bef7b7113652438759b7b63d2c126388",
+  "signature": "fd4b6c8d2ecc15dd3f15c19cf414cb1b0e85779bcfd704defe4677062b79df18ea28bc1ad059a553b788b92a3def79dd8cbee38503f53055173b54a880b7bf02"
+}
