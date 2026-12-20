@@ -1,0 +1,32 @@
+{
+  "contribution_id": "10ddb493e1f056df90e250f5fa1992b844da4556877f42188e36a5877078599b",
+  "payload": {
+    "artifacts": [
+      {
+        "name": "script.lean",
+        "sha256": "b894dead7d38a2fc75b35f03f64d1e1cbf9361fa39696bf6de8b26ec507513f6",
+        "size": 8680
+      },
+      {
+        "name": "sources.md",
+        "sha256": "c40227a0ef66256f15299b497b652f11d2a8ed730357f5bd4f1e4d21a180b44b",
+        "size": 2662
+      }
+    ],
+    "author": "5246ea79c39c8b090aeb9236a084517810f65c872d841a41e37a0f8e3be58546",
+    "kind": "lemma",
+    "mode": "formalized",
+    "parents": [],
+    "reward": {
+      "coldkey": "5CMcGkjhsfp4SyLANfZK3Khoj6vmhAsVf7RUQsbbDYVuqZUG",
+      "hotkey": "5D5F3AUbf3nDt8gnAP9oyxNc1yZ6MFFN7t8TuDPJUquZnR4K"
+    },
+    "reward_target_id": "fc-target:Erdos400.erdos_400.parts.i",
+    "schema_version": 1,
+    "target": "erdos-400-parts-i",
+    "tasks_commit": "6a786f997e18e8f095762a2830d191b7e25e505e",
+    "title": "Prime valuation bounds for shifted factorial windows and explicit summatory bounds for every k"
+  },
+  "reward_signature": "48d95865419317da36d5c54c2870e301c0543e46430226f5f3f249799faaca22ddac3855d1263b7e1eb2ce2dba96040b49ef0a3237d1f9e561fd773928334386",
+  "signature": "7080eee8bed8fab8cdf9590f70b303427b54c417f7d8aae87059c8bea256e5e411bd8747972d6a449530648b67ce246292d4ed417f40745ed0145f10a337cd0d"
+}
